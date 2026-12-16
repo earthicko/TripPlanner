@@ -1,0 +1,45 @@
+{
+  "name": "trip-planner",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "extension:export": "node scripts/export-extension.mjs",
+    "extension:lint": "web-ext lint --source-dir extension"
+  },
+  "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "date-fns": "^4.4.0",
+    "drizzle-orm": "^0.45.4",
+    "leaflet": "^1.9.4",
+    "next": "15.5.31",
+    "playwright": "^1.66.0",
+    "react": "19.1.0",
+    "react-day-picker": "^10.0.3",
+    "react-dom": "19.1.0",
+    "react-leaflet": "^5.0.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@tailwindcss/postcss": "^4",
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/leaflet": "^1.9.23",
+    "@types/node": "^22.20.8",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "drizzle-kit": "^0.31.11",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.31",
+    "tailwindcss": "^4",
+    "typescript": "^5",
+    "vitest": "^5.1.2",
+    "web-ext": "^10.10.0"
+  }
+}

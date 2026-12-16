@@ -1,0 +1,642 @@
+[
+ {
+  "searchResults": [
+   {
+    "avgRatingA11yLabel": "평점 5.0점(5점 만점)",
+    "avgRatingLocalized": "5.0",
+    "bookableOptionId": null,
+    "listingParamOverrides": {
+     "adults": null,
+     "categoryTag": null,
+     "causeId": null,
+     "checkin": null,
+     "checkout": null,
+     "children": null,
+     "distanceInKm": null,
+     "highlightType": null,
+     "infants": null,
+     "pets": null,
+     "photoId": null,
+     "relaxedAmenityIds": [],
+     "splitStaysLocationPrecisions": [],
+     "splitStaysLocationsAcpIds": [],
+     "splitStaysUuid": null,
+     "amenities": []
+    },
+    "structuredDisplayPrice": {
+     "primaryLine": {
+      "accessibilityLabel": "총액 ₩1,141,101, 원래 요금 ₩1,295,562",
+      "discountedPrice": "₩1,141,101",
+      "originalPrice": "₩1,295,562",
+      "qualifier": "총액",
+      "concatQualifierLeft": true,
+      "trailing": null
+     },
+     "secondaryLine": null,
+     "explanationData": {
+      "title": "요금 세부정보",
+      "subtitle": null,
+      "priceDetails": [
+       {
+        "items": [
+         {
+          "description": "3박 x ₩431,854",
+          "priceString": "₩1,295,562",
+          "explanationData": null
+         },
+         {
+          "description": "특별가 제안",
+          "priceString": "-₩103,278",
+          "originalPriceString": null,
+          "explanationData": null
+         },
+         {
+          "description": "특별가 제안",
+          "priceString": "-₩51,183",
+          "originalPriceString": null,
+          "explanationData": null
+         }
+        ],
+        "renderBorderTop": false,
+        "collapsable": null
+       },
+       {
+        "items": [
+         {
+          "description": "총액",
+          "priceString": "₩1,141,101",
+          "explanationData": null,
+          "originalPriceString": null,
+          "accessibilityLabel": "총 요금: ₩1,141,101"
+         }
+        ],
+        "renderBorderTop": true,
+        "collapsable": null
+       }
+      ]
+     },
+     "explanationDataDisplayPosition": "PRIMARY_LINE",
+     "displayPriceStyle": "REGULATED_TOTAL"
+    },
+    "coverPhotoIds": null,
+    "paymentMessages": [
+     {
+      "text": "취소 수수료 없음",
+      "type": "FREE_CANCELLATION_HIGHLIGHT",
+      "displayType": "GREY_PILL"
+     }
+    ],
+    "title": null,
+    "eyebrowLocation": null,
+    "subtitle": null,
+    "nameLocalized": {
+     "localizedStringWithTranslationPreference": "New House! 쿠라마에역에서 도보 6분 | 아사쿠사·스카이트리에서 매우 가깝습니다 | 욕실 2개 | 82㎡의 현대적인 숙소! ｜공항 직통"
+    },
+    "propertyId": null,
+    "structuredContent": {
+     "distance": [],
+     "mapCategoryInfo": null,
+     "mapPrimaryLine": [
+      {
+       "body": "침대 7개",
+       "bodyA11yLabel": null,
+       "bodyType": null,
+       "fontWeight": null,
+       "headline": null,
+       "type": "BEDINFO"
+      },
+      {
+       "body": "침실 3개",
+       "bodyA11yLabel": null,
+       "bodyType": null,
+       "fontWeight": null,
+       "headline": null,
+       "type": "BEDINFO"
+      },
+      {
+       "body": "욕실 2개",
+       "bodyA11yLabel": null,
+       "bodyType": null,
+       "fontWeight": null,
+       "headline": null,
+       "type": "BATHROOMINFO"
+      }
+     ],
+     "mapSecondaryLine": [],
+     "primaryLine": [
+      {
+       "body": "침대 7개",
+       "bodyA11yLabel": null,
+       "bodyType": null,
+       "fontWeight": null,
+       "headline": null,
+       "type": "BEDINFO"
+      },
+      {
+       "body": "침실 3개",
+       "bodyA11yLabel": null,
+       "bodyType": null,
+       "fontWeight": null,
+       "headline": null,
+       "type": "BEDINFO"
+      },
+      {
+       "body": "욕실 2개",
+       "bodyA11yLabel": null,
+       "bodyType": null,
+       "fontWeight": null,
+       "headline": null,
+       "type": "BATHROOMINFO"
+      }
+     ],
+     "secondaryLine": null,
+     "tertiaryLine": [],
+     "reviewSnippet": [],
+     "explanation": []
+    },
+    "demandStayListing": {
+     "id": "RGVtYW5kU3RheUxpc3Rpbmc6MTY0MzUwMTE0MDcyNDMxNDc3Ng==",
+     "location": {
+      "coordinate": {
+       "latitude": 35.70422,
+       "longitude": 139.79728
+      }
+     },
+     "description": {
+      "name": {
+       "localizedStringWithTranslationPreference": "New House! 쿠라마에역에서 도보 6분 | 아사쿠사·스카이트리에서 매우 가깝습니다 | 욕실 2개 | 82㎡의 현대적인 숙소! ｜공항 직통"
+      }
+     },
+     "wishlistItems": [],
+     "nameLocale": "ko"
+    },
+    "priceBreakdownMessages": []
+   },
+   {
+    "avgRatingA11yLabel": "평점 4.83점(5점 만점)",
+    "avgRatingLocalized": "4.83",
+    "bookableOptionId": null,
+    "listingParamOverrides": {
+     "adults": null,
+     "categoryTag": null,
+     "causeId": null,
+     "checkin": null,
+     "checkout": null,
+     "children": null,
+     "distanceInKm": null,
+     "highlightType": null,
+     "infants": null,
+     "pets": null,
+     "photoId": null,
+     "relaxedAmenityIds": [],
+     "splitStaysLocationPrecisions": [],
+     "splitStaysLocationsAcpIds": [],
+     "splitStaysUuid": null,
+     "amenities": []
+    },
+    "structuredDisplayPrice": {
+     "primaryLine": {
+      "accessibilityLabel": "총액 ₩1,094,826",
+      "price": "₩1,094,826",
+      "qualifier": "총액",
+      "concatQualifierLeft": true,
+      "trailing": null
+     },
+     "secondaryLine": null,
+     "explanationData": {
+      "title": "요금 세부정보",
+      "subtitle": null,
+      "priceDetails": [
+       {
+        "items": [
+         {
+          "description": "3박 x ₩364,942",
+          "priceString": "₩1,094,826",
+          "explanationData": null
+         }
+        ],
+        "renderBorderTop": false,
+        "collapsable": null
+       }
+      ]
+     },
+     "explanationDataDisplayPosition": "PRIMARY_LINE",
+     "displayPriceStyle": "REGULATED_TOTAL"
+    },
+    "coverPhotoIds": null,
+    "paymentMessages": [
+     {
+      "text": "취소 수수료 없음",
+      "type": "FREE_CANCELLATION_HIGHLIGHT",
+      "displayType": "GREY_PILL"
+     }
+    ],
+    "title": null,
+    "eyebrowLocation": null,
+    "subtitle": null,
+    "nameLocalized": {
+     "localizedStringWithTranslationPreference": "160㎡ 침실 4개 욕실 2개 화장실 2개 지하철 도보 4분 엘리베이터 있음 일본 다운타운 도쿄역 자동차 13분"
+    },
+    "propertyId": null,
+    "structuredContent": {
+     "distance": [],
+     "mapCategoryInfo": null,
+     "mapPrimaryLine": [
+      {
+       "body": "침대 7개",
+       "bodyA11yLabel": null,
+       "bodyType": null,
+       "fontWeight": null,
+       "headline": null,
+       "type": "BEDINFO"
+      },
+      {
+       "body": "침실 4개",
+       "bodyA11yLabel": null,
+       "bodyType": null,
+       "fontWeight": null,
+       "headline": null,
+       "type": "BEDINFO"
+      },
+      {
+       "body": "욕실 1개",
+       "bodyA11yLabel": null,
+       "bodyType": null,
+       "fontWeight": null,
+       "headline": null,
+       "type": "BATHROOMINFO"
+      }
+     ],
+     "mapSecondaryLine": [],
+     "primaryLine": [
+      {
+       "body": "침대 7개",
+       "bodyA11yLabel": null,
+       "bodyType": null,
+       "fontWeight": null,
+       "headline": null,
+       "type": "BEDINFO"
+      },
+      {
+       "body": "침실 4개",
+       "bodyA11yLabel": null,
+       "bodyType": null,
+       "fontWeight": null,
+       "headline": null,
+       "type": "BEDINFO"
+      },
+      {
+       "body": "욕실 1개",
+       "bodyA11yLabel": null,
+       "bodyType": null,
+       "fontWeight": null,
+       "headline": null,
+       "type": "BATHROOMINFO"
+      }
+     ],
+     "secondaryLine": null,
+     "tertiaryLine": [],
+     "reviewSnippet": [],
+     "explanation": []
+    },
+    "demandStayListing": {
+     "id": "RGVtYW5kU3RheUxpc3Rpbmc6MTczOTYyODYyNzYzMDEwMDQ1Ng==",
+     "location": {
+      "coordinate": {
+       "latitude": 35.6885,
+       "longitude": 139.7938
+      }
+     },
+     "description": {
+      "name": {
+       "localizedStringWithTranslationPreference": "160㎡ 침실 4개 욕실 2개 화장실 2개 지하철 도보 4분 엘리베이터 있음 일본 다운타운 도쿄역 자동차 13분"
+      }
+     },
+     "wishlistItems": [],
+     "nameLocale": "ko"
+    },
+    "priceBreakdownMessages": []
+   },
+   {
+    "avgRatingA11yLabel": "평점 4.87점(5점 만점)",
+    "avgRatingLocalized": "4.87",
+    "bookableOptionId": null,
+    "listingParamOverrides": {
+     "adults": null,
+     "categoryTag": null,
+     "causeId": null,
+     "checkin": null,
+     "checkout": null,
+     "children": null,
+     "distanceInKm": null,
+     "highlightType": null,
+     "infants": null,
+     "pets": null,
+     "photoId": null,
+     "relaxedAmenityIds": [],
+     "splitStaysLocationPrecisions": [],
+     "splitStaysLocationsAcpIds": [],
+     "splitStaysUuid": null,
+     "amenities": []
+    },
+    "structuredDisplayPrice": {
+     "primaryLine": {
+      "accessibilityLabel": "총액 ₩1,014,872, 원래 요금 ₩1,127,635",
+      "discountedPrice": "₩1,014,872",
+      "originalPrice": "₩1,127,635",
+      "qualifier": "총액",
+      "concatQualifierLeft": true,
+      "trailing": null
+     },
+     "secondaryLine": null,
+     "explanationData": {
+      "title": "요금 세부정보",
+      "subtitle": null,
+      "priceDetails": [
+       {
+        "items": [
+         {
+          "description": "3박 x ₩375,878",
+          "priceString": "₩1,127,635",
+          "explanationData": null
+         },
+         {
+          "description": "조기 예약 할인",
+          "priceString": "-₩112,763",
+          "originalPriceString": null,
+          "explanationData": null
+         }
+        ],
+        "renderBorderTop": false,
+        "collapsable": null
+       },
+       {
+        "items": [
+         {
+          "description": "총액",
+          "priceString": "₩1,014,872",
+          "explanationData": null,
+          "originalPriceString": null,
+          "accessibilityLabel": "총 요금: ₩1,014,872"
+         }
+        ],
+        "renderBorderTop": true,
+        "collapsable": null
+       }
+      ]
+     },
+     "explanationDataDisplayPosition": "PRIMARY_LINE",
+     "displayPriceStyle": "REGULATED_TOTAL"
+    },
+    "coverPhotoIds": null,
+    "paymentMessages": [
+     {
+      "text": "조기 예약 할인",
+      "type": "STAY_EARLY_BIRD_DISCOUNT_HIGHLIGHT",
+      "displayType": "GREEN_PILL"
+     },
+     {
+      "text": "오늘 ₩0 결제",
+      "type": "PAY_ZERO_UPFRONT_HIGHLIGHT",
+      "displayType": "GREY_PILL"
+     },
+     {
+      "text": "취소 수수료 없음",
+      "type": "FREE_CANCELLATION_HIGHLIGHT",
+      "displayType": "GREY_PILL"
+     }
+    ],
+    "title": null,
+    "eyebrowLocation": null,
+    "subtitle": null,
+    "nameLocalized": {
+     "localizedStringWithTranslationPreference": "JR 아사쿠사바시 역 도보 30초 | 아사쿠사 스카이트리 아키하바라 직통 | 최대 8명 | 60㎡ 전용 | 세탁기 및 건조기 완비"
+    },
+    "propertyId": null,
+    "structuredContent": {
+     "distance": [],
+     "mapCategoryInfo": null,
+     "mapPrimaryLine": [
+      {
+       "body": "침대 6개",
+       "bodyA11yLabel": null,
+       "bodyType": null,
+       "fontWeight": null,
+       "headline": null,
+       "type": "BEDINFO"
+      },
+      {
+       "body": "침실 3개",
+       "bodyA11yLabel": null,
+       "bodyType": null,
+       "fontWeight": null,
+       "headline": null,
+       "type": "BEDINFO"
+      },
+      {
+       "body": "욕실 1개",
+       "bodyA11yLabel": null,
+       "bodyType": null,
+       "fontWeight": null,
+       "headline": null,
+       "type": "BATHROOMINFO"
+      }
+     ],
+     "mapSecondaryLine": [],
+     "primaryLine": [
+      {
+       "body": "침대 6개",
+       "bodyA11yLabel": null,
+       "bodyType": null,
+       "fontWeight": null,
+       "headline": null,
+       "type": "BEDINFO"
+      },
+      {
+       "body": "침실 3개",
+       "bodyA11yLabel": null,
+       "bodyType": null,
+       "fontWeight": null,
+       "headline": null,
+       "type": "BEDINFO"
+      },
+      {
+       "body": "욕실 1개",
+       "bodyA11yLabel": null,
+       "bodyType": null,
+       "fontWeight": null,
+       "headline": null,
+       "type": "BATHROOMINFO"
+      }
+     ],
+     "secondaryLine": null,
+     "tertiaryLine": [],
+     "reviewSnippet": [],
+     "explanation": []
+    },
+    "demandStayListing": {
+     "id": "RGVtYW5kU3RheUxpc3Rpbmc6MTY4NTM4NzcwOTU5MDA1NDg4OQ==",
+     "location": {
+      "coordinate": {
+       "latitude": 35.6977,
+       "longitude": 139.7836
+      }
+     },
+     "description": {
+      "name": {
+       "localizedStringWithTranslationPreference": "JR 아사쿠사바시 역 도보 30초 | 아사쿠사 스카이트리 아키하바라 직통 | 최대 8명 | 60㎡ 전용 | 세탁기 및 건조기 완비"
+      }
+     },
+     "wishlistItems": [],
+     "nameLocale": "ko"
+    },
+    "priceBreakdownMessages": []
+   },
+   {
+    "avgRatingA11yLabel": "평점 5.0점(5점 만점)",
+    "avgRatingLocalized": "5.0",
+    "bookableOptionId": null,
+    "listingParamOverrides": {
+     "adults": null,
+     "categoryTag": null,
+     "causeId": null,
+     "checkin": null,
+     "checkout": null,
+     "children": null,
+     "distanceInKm": null,
+     "highlightType": null,
+     "infants": null,
+     "pets": null,
+     "photoId": null,
+     "relaxedAmenityIds": [],
+     "splitStaysLocationPrecisions": [],
+     "splitStaysLocationsAcpIds": [],
+     "splitStaysUuid": null,
+     "amenities": []
+    },
+    "structuredDisplayPrice": {
+     "primaryLine": {
+      "accessibilityLabel": "총액 ₩1,280,199",
+      "price": "₩1,280,199",
+      "qualifier": "총액",
+      "concatQualifierLeft": true,
+      "trailing": null
+     },
+     "secondaryLine": null,
+     "explanationData": {
+      "title": "요금 세부정보",
+      "subtitle": null,
+      "priceDetails": [
+       {
+        "items": [
+         {
+          "description": "3박 x ₩426,733",
+          "priceString": "₩1,280,199",
+          "explanationData": null
+         }
+        ],
+        "renderBorderTop": false,
+        "collapsable": null
+       }
+      ]
+     },
+     "explanationDataDisplayPosition": "PRIMARY_LINE",
+     "displayPriceStyle": "REGULATED_TOTAL"
+    },
+    "coverPhotoIds": null,
+    "paymentMessages": [
+     {
+      "text": "취소 수수료 없음",
+      "type": "FREE_CANCELLATION_HIGHLIGHT",
+      "displayType": "GREY_PILL"
+     }
+    ],
+    "title": null,
+    "eyebrowLocation": null,
+    "subtitle": null,
+    "nameLocalized": {
+     "localizedStringWithTranslationPreference": "아카사카/역까지 도보 2분/최대 12명/신주쿠/시부야/긴자/아사쿠사 직통/3개 객실/3개 욕조 3개 화장실/90㎡/미나토구"
+    },
+    "propertyId": null,
+    "structuredContent": {
+     "distance": [],
+     "mapCategoryInfo": null,
+     "mapPrimaryLine": [
+      {
+       "body": "침대 11개",
+       "bodyA11yLabel": null,
+       "bodyType": null,
+       "fontWeight": null,
+       "headline": null,
+       "type": "BEDINFO"
+      },
+      {
+       "body": "침실 3개",
+       "bodyA11yLabel": null,
+       "bodyType": null,
+       "fontWeight": null,
+       "headline": null,
+       "type": "BEDINFO"
+      },
+      {
+       "body": "욕실 1개",
+       "bodyA11yLabel": null,
+       "bodyType": null,
+       "fontWeight": null,
+       "headline": null,
+       "type": "BATHROOMINFO"
+      }
+     ],
+     "mapSecondaryLine": [],
+     "primaryLine": [
+      {
+       "body": "침대 11개",
+       "bodyA11yLabel": null,
+       "bodyType": null,
+       "fontWeight": null,
+       "headline": null,
+       "type": "BEDINFO"
+      },
+      {
+       "body": "침실 3개",
+       "bodyA11yLabel": null,
+       "bodyType": null,
+       "fontWeight": null,
+       "headline": null,
+       "type": "BEDINFO"
+      },
+      {
+       "body": "욕실 1개",
+       "bodyA11yLabel": null,
+       "bodyType": null,
+       "fontWeight": null,
+       "headline": null,
+       "type": "BATHROOMINFO"
+      }
+     ],
+     "secondaryLine": null,
+     "tertiaryLine": [],
+     "reviewSnippet": [],
+     "explanation": []
+    },
+    "demandStayListing": {
+     "id": "RGVtYW5kU3RheUxpc3Rpbmc6MTc0OTEzMzU0NTAzMTY1NTY5Nw==",
+     "location": {
+      "coordinate": {
+       "latitude": 35.6729,
+       "longitude": 139.7381
+      }
+     },
+     "description": {
+      "name": {
+       "localizedStringWithTranslationPreference": "아카사카/역까지 도보 2분/최대 12명/신주쿠/시부야/긴자/아사쿠사 직통/3개 객실/3개 욕조 3개 화장실/90㎡/미나토구"
+      }
+     },
+     "wishlistItems": [],
+     "nameLocale": "ko"
+    },
+    "priceBreakdownMessages": []
+   }
+  ]
+ }
+]

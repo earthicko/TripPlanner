@@ -1,0 +1,317 @@
+[
+ {
+  "data": {
+   "addHistory": null
+  }
+ },
+ {
+  "data": {
+   "priceGraph": {
+    "averageLowestFare": 345791.4285714286,
+    "fares": [
+     {
+      "lowestFare": 355764,
+      "searchDate": "2026-10-17",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 363595,
+      "searchDate": "2026-10-18",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 288400,
+      "searchDate": "2026-10-19",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 350498,
+      "searchDate": "2026-10-20",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 349916,
+      "searchDate": "2026-10-21",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 355799,
+      "searchDate": "2026-10-22",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 356360,
+      "searchDate": "2026-10-23",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 356817,
+      "searchDate": "2026-10-24",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 356603,
+      "searchDate": "2026-10-25",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 356181,
+      "searchDate": "2026-10-26",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 351179,
+      "searchDate": "2026-10-27",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 357073,
+      "searchDate": "2026-10-28",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 212300,
+      "searchDate": "2026-10-29",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 340463,
+      "searchDate": "2026-10-30",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 354900,
+      "searchDate": "2026-10-31",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 369815,
+      "searchDate": "2026-11-01",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 351137,
+      "searchDate": "2026-11-02",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 355215,
+      "searchDate": "2026-11-03",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 355473,
+      "searchDate": "2026-11-04",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 364486,
+      "searchDate": "2026-11-05",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 362485,
+      "searchDate": "2026-11-06",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 364104,
+      "searchDate": "2026-11-07",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 373027,
+      "searchDate": "2026-11-08",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 373501,
+      "searchDate": "2026-11-09",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 374322,
+      "searchDate": "2026-11-10",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 372800,
+      "searchDate": "2026-11-11",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 376771,
+      "searchDate": "2026-11-12",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 369945,
+      "searchDate": "2026-11-13",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 369840,
+      "searchDate": "2026-11-14",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 369840,
+      "searchDate": "2026-11-15",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 385475,
+      "searchDate": "2026-11-16",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 381622,
+      "searchDate": "2026-11-17",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 381000,
+      "searchDate": "2026-11-18",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 296188,
+      "searchDate": "2026-11-19",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 305070,
+      "searchDate": "2026-11-20",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 330504,
+      "searchDate": "2026-11-21",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 330504,
+      "searchDate": "2026-11-22",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 340000,
+      "searchDate": "2026-11-23",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 350700,
+      "searchDate": "2026-11-24",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 336700,
+      "searchDate": "2026-11-25",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 313600,
+      "searchDate": "2026-11-26",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 313600,
+      "searchDate": "2026-11-27",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 313600,
+      "searchDate": "2026-11-28",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 333677,
+      "searchDate": "2026-11-29",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 321200,
+      "searchDate": "2026-11-30",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 359607,
+      "searchDate": "2026-12-01",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 352800,
+      "searchDate": "2026-12-02",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 360800,
+      "searchDate": "2026-12-03",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 364965,
+      "searchDate": "2026-12-04",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 363524,
+      "searchDate": "2026-12-05",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 363524,
+      "searchDate": "2026-12-06",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 355141,
+      "searchDate": "2026-12-07",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 355490,
+      "searchDate": "2026-12-08",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 363636,
+      "searchDate": "2026-12-09",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 371200,
+      "searchDate": "2026-12-10",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 222600,
+      "searchDate": "2026-12-11",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 221800,
+      "searchDate": "2026-12-12",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 380400,
+      "searchDate": "2026-12-13",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 383100,
+      "searchDate": "2026-12-14",
+      "__typename": "PriceGraphFareBySearchKey"
+     },
+     {
+      "lowestFare": 382100,
+      "searchDate": "2026-12-15",
+      "__typename": "PriceGraphFareBySearchKey"
+     }
+    ],
+    "__typename": "PriceGraph"
+   }
+  }
+ }
+]

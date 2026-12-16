@@ -1,0 +1,64 @@
+{
+  "manifest_version": 2,
+  "name": "TripPlanner 항공권 가져오기",
+  "version": "1.0.0",
+  "description": "네이버 항공권·스카이스캐너에서 직접 검색한 결과를 로컬 TripPlanner 앱으로 보냅니다.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "tripplanner@local",
+      "strict_min_version": "142.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  },
+  "icons": {
+    "48": "icons/icon.svg",
+    "96": "icons/icon.svg"
+  },
+  "permissions": [
+    "webRequest",
+    "webRequestBlocking",
+    "storage",
+    "https://flight.naver.com/*",
+    "https://flight-api.naver.com/*",
+    "https://www.skyscanner.co.kr/*",
+    "http://localhost/*",
+    "http://127.0.0.1/*"
+  ],
+  "background": {
+    "scripts": [
+      "lib.js",
+      "background.js"
+    ],
+    "persistent": true
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://flight.naver.com/*",
+        "https://www.skyscanner.co.kr/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "http://localhost/*",
+        "http://127.0.0.1/*"
+      ],
+      "js": [
+        "app-bridge.js"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "options_ui": {
+    "page": "options.html",
+    "browser_style": false
+  }
+}

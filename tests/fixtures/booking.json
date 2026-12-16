@@ -1,0 +1,3027 @@
+{
+ "2": [
+  {
+   "data": {
+    "results": [
+     {
+      "personalizedSummary": {
+       "summary": "",
+       "reviewsCount": 0,
+       "segment": "",
+       "languageCode": ""
+      },
+      "acceptsWalletCredit": false,
+      "basicPropertyData": {
+       "accommodationTypeId": 204,
+       "id": 397746,
+       "isTestProperty": false,
+       "location": {
+        "address": "Chiyoda-ku Marunouchi 1-9-1",
+        "city": "Tokyo",
+        "countryCode": "jp",
+        "distanceToPointOfSearchKm": 0.1050227714131191,
+        "latitude": 35.68145279758043,
+        "longitude": 139.7659796476364
+       },
+       "pageName": "tokyo-station",
+       "ufi": -246227,
+       "reviews": {
+        "totalScore": 9.5,
+        "reviewsCount": 1194,
+        "totalScoreTextTag": {
+         "translation": "강력 추천"
+        },
+        "showScore": true,
+        "secondaryScore": 9.8,
+        "secondaryTextTag": {
+         "translation": "위치",
+         "tag": "hotel_location"
+        },
+        "showSecondaryScore": true
+       },
+       "externalReviews": null,
+       "starRating": {
+        "value": 5,
+        "symbol": "STARS",
+        "caption": {
+         "translation": "성급 정보는 숙소 측에서 Booking.com에 제공하는 것으로, 보통 공식적인 호텔 평가 기관이나 기타 제3자에 의해 결정됩니다."
+        },
+        "tocLink": {
+         "translation": "자세한 정보는 '서비스 운영 방식' 페이지를 참고해 주세요"
+        },
+        "showAdditionalInfoIcon": false
+       },
+       "isClosed": false,
+       "paymentConfig": {
+        "installments": null
+       }
+      },
+      "customBadges": {
+       "showSkiToDoor": false,
+       "showBhTravelCreditBadge": false,
+       "showOnlineCheckinBadge": null
+      },
+      "description": null,
+      "displayName": {
+       "text": "더 도쿄 스테이션 호텔 (The Tokyo Station Hotel)",
+       "translationTag": {
+        "translation": null
+       }
+      },
+      "geniusInfo": null,
+      "location": {
+       "displayLocation": "치요다, 도쿄",
+       "mainDistance": "지도 중앙에서의 거리: 100m",
+       "publicTransportDistanceDescription": "Tokyo에서 150미터 이내에 있습니다",
+       "skiLiftDistance": null,
+       "beachDistance": null,
+       "nearbyBeachNames": [],
+       "beachWalkingTime": null,
+       "geoDistanceMeters": null,
+       "isCentrallyLocated": true,
+       "isWithinBestLocationScoreArea": true,
+       "popularFreeDistrictName": "도쿄 역"
+      },
+      "mealPlanIncluded": null,
+      "persuasion": {
+       "autoextended": false,
+       "geniusRateAvailable": false,
+       "highlighted": false,
+       "preferred": false,
+       "preferredPlus": false,
+       "showNativeAdLabel": false,
+       "nativeAdId": null,
+       "nativeAdsCpc": null,
+       "nativeAdsTracking": null
+      },
+      "sponsoredListingData": null,
+      "ribbon": null,
+      "recommendedDate": {
+       "checkin": "",
+       "checkout": "",
+       "lengthOfStay": 0
+      },
+      "showGeniusLoginMessage": false,
+      "isInGeniusRateSharingUfiVariant": true,
+      "hostTraderLabel": "PROFESSIONAL",
+      "soldOutInfo": {
+       "isSoldOut": false,
+       "messages": [],
+       "alternativeDatesMessages": []
+      },
+      "nbWishlists": 0,
+      "nonMatchingFlexibleFilterOptions": [],
+      "visibilityBoosterEnabled": false,
+      "preferredCommissionBoostEnabled": false,
+      "showAdLabel": false,
+      "isNewlyOpened": false,
+      "propertySustainability": {
+       "isSustainable": true,
+       "certifications": [
+        {
+         "name": "Sakura Quality An ESG Practice"
+        }
+       ]
+      },
+      "seoThemes": [],
+      "propertyTypeTagMatch": null,
+      "relocationMode": null,
+      "bundleRatesAvailable": false,
+      "propertyUspBadges": [],
+      "matchingUnitConfigurations": {
+       "commonConfiguration": {
+        "name": null,
+        "unitId": 0,
+        "bedConfigurations": [
+         {
+          "beds": [
+           {
+            "count": 2,
+            "type": 1
+           }
+          ],
+          "nbAllBeds": 2
+         }
+        ],
+        "nbAllBeds": 2,
+        "nbBathrooms": 0,
+        "nbBedrooms": 0,
+        "nbKitchens": 0,
+        "nbLivingrooms": 0,
+        "nbUnits": 1,
+        "unitTypeNames": [],
+        "localizedArea": null,
+        "hasAirCondition": null
+       },
+       "unitConfigurations": [
+        {
+         "name": "사우스 윙 수페리어 트윈 - 흡연실",
+         "unitId": 39774605,
+         "bedConfigurations": [
+          {
+           "beds": [
+            {
+             "count": 2,
+             "type": 1
+            }
+           ],
+           "nbAllBeds": 2
+          }
+         ],
+         "apartmentRooms": [],
+         "nbAllBeds": 2,
+         "nbBathrooms": 0,
+         "nbBedrooms": 0,
+         "nbKitchens": 0,
+         "nbLivingrooms": 0,
+         "nbUnits": 1,
+         "unitTypeNames": [],
+         "localizedArea": null,
+         "unitTypeId": 8,
+         "hasAirCondition": null
+        }
+       ]
+      },
+      "blocks": [
+       {
+        "blockId": {
+         "roomId": "39774605",
+         "occupancy": 2,
+         "policyGroupId": "0",
+         "packageId": "0",
+         "mealPlanId": 0,
+         "bundleId": 0
+        },
+        "finalPrice": {
+         "amount": 2293151.8813748,
+         "currency": "KRW"
+        },
+        "originalPrice": {
+         "amount": 276556.75704233686,
+         "currency": "JPY"
+        },
+        "onlyXLeftMessage": null,
+        "onlyXLeftCount": null,
+        "freeCancellationUntil": null,
+        "hasCrib": false,
+        "blockMatchTags": {
+         "childStaysForFree": false,
+         "freeStayChildrenAges": []
+        },
+        "thirdPartyInventoryContext": {
+         "isTpiBlock": true
+        },
+        "mealPlanIncluded": null
+       }
+      ],
+      "bookerExperienceContentUIComponentProps": [],
+      "cardLabels": [],
+      "personalizedPhotos": [],
+      "generatedPropertyTitle": "",
+      "descriptionSummary": null,
+      "priceDisplayInfoIrene": {
+       "chargesInfo": {
+        "translation": "추가 요금이 발생할 수 있습니다"
+       },
+       "displayPrice": {
+        "copy": {
+         "translation": "총 요금"
+        },
+        "amountPerStay": {
+         "amount": "₩2,293,152",
+         "amountRounded": "₩2,293,152",
+         "amountUnformatted": 2293151.8813748,
+         "currency": "KRW"
+        },
+        "amountPerStayHotelCurr": {
+         "amount": "¥276,557",
+         "amountRounded": "¥276,557",
+         "amountUnformatted": 276556.75704233686,
+         "currency": "JPY"
+        }
+       },
+       "averagePricePerNight": {
+        "amount": "",
+        "amountRounded": "",
+        "amountUnformatted": 0,
+        "currency": ""
+       },
+       "priceBeforeDiscount": {
+        "copy": {
+         "translation": null
+        },
+        "amountPerStay": {
+         "amount": "",
+         "amountRounded": "",
+         "amountUnformatted": 0,
+         "currency": ""
+        }
+       },
+       "rewards": {
+        "rewardsList": [],
+        "rewardsAggregated": {
+         "amountPerStay": {
+          "amount": "",
+          "amountRounded": "",
+          "amountUnformatted": 0,
+          "currency": ""
+         },
+         "copy": {
+          "translation": null
+         }
+        }
+       },
+       "useRoundedAmount": true,
+       "discounts": [],
+       "excludedCharges": {
+        "excludeChargesAggregated": {
+         "copy": {
+          "translation": null
+         },
+         "amountPerStay": {
+          "amount": "₩257,924",
+          "amountRounded": "₩257,924",
+          "amountUnformatted": 257924.18191319797,
+          "currency": "KRW"
+         }
+        },
+        "excludeChargesList": [
+         {
+          "chargeMode": "PER_STAY",
+          "chargeInclusion": "EXCLUDED",
+          "chargeType": 23,
+          "amountPerStay": {
+           "amount": "₩257,924",
+           "amountRounded": "₩257,924",
+           "amountUnformatted": 257924.18191319797,
+           "currency": "KRW"
+          }
+         },
+         {
+          "chargeMode": "INCALCULABLE",
+          "chargeInclusion": "EXCLUDED",
+          "chargeType": 22,
+          "amountPerStay": {
+           "amount": "₩0",
+           "amountRounded": "₩0",
+           "amountUnformatted": 0,
+           "currency": "KRW"
+          }
+         }
+        ]
+       },
+       "taxExceptions": [],
+       "displayConfig": [
+        {
+         "key": "use_nightly_prices",
+         "value": false
+        },
+        {
+         "key": "use_nightly_as_dominant",
+         "value": false
+        },
+        {
+         "key": "use_js_tracking",
+         "value": true
+        }
+       ],
+       "serverTranslations": []
+      },
+      "licenseDetails": null,
+      "isTpiExclusiveProperty": false,
+      "propertyCribsAvailabilityLabel": null,
+      "trackOnView": [
+       {
+        "type": 0,
+        "experimentHash": "ODRdeRRNPLbbHVJSBeXJKHIDJNMTKe",
+        "value": 2
+       },
+       {
+        "type": 0,
+        "experimentHash": "ODRdeRRNPLbbHVJSBeXJKHIDJNMTKe",
+        "value": 3
+       },
+       {
+        "type": 0,
+        "experimentHash": "ODRdeRRNPLbbHVJSBeXJKHIDJNMTKe",
+        "value": 6
+       }
+      ]
+     },
+     {
+      "personalizedSummary": {
+       "summary": "",
+       "reviewsCount": 0,
+       "segment": "",
+       "languageCode": ""
+      },
+      "acceptsWalletCredit": false,
+      "basicPropertyData": {
+       "accommodationTypeId": 204,
+       "id": 1637834,
+       "isTestProperty": false,
+       "location": {
+        "address": "Chiyoda-ku, Marunouchi 1-8-2",
+        "city": "Tokyo",
+        "countryCode": "jp",
+        "distanceToPointOfSearchKm": 0.2233957069742755,
+        "latitude": 35.68202258036077,
+        "longitude": 139.76935654878616
+       },
+       "pageName": "oakwood-premier-tokyo",
+       "ufi": -246227,
+       "reviews": {
+        "totalScore": 9,
+        "reviewsCount": 579,
+        "totalScoreTextTag": {
+         "translation": "최고"
+        },
+        "showScore": true,
+        "secondaryScore": 9.6,
+        "secondaryTextTag": {
+         "translation": "위치",
+         "tag": "hotel_location"
+        },
+        "showSecondaryScore": true
+       },
+       "externalReviews": null,
+       "starRating": {
+        "value": 5,
+        "symbol": "STARS",
+        "caption": {
+         "translation": "성급 정보는 숙소 측에서 Booking.com에 제공하는 것으로, 보통 공식적인 호텔 평가 기관이나 기타 제3자에 의해 결정됩니다."
+        },
+        "tocLink": {
+         "translation": "자세한 정보는 '서비스 운영 방식' 페이지를 참고해 주세요"
+        },
+        "showAdditionalInfoIcon": false
+       },
+       "isClosed": false,
+       "paymentConfig": {
+        "installments": null
+       }
+      },
+      "customBadges": {
+       "showSkiToDoor": false,
+       "showBhTravelCreditBadge": false,
+       "showOnlineCheckinBadge": null
+      },
+      "description": null,
+      "displayName": {
+       "text": "오크우드 프리미어 도쿄(Oakwood Premier Tokyo)",
+       "translationTag": {
+        "translation": null
+       }
+      },
+      "geniusInfo": null,
+      "location": {
+       "displayLocation": "치요다, 도쿄",
+       "mainDistance": "지도 중앙에서의 거리: 200m",
+       "publicTransportDistanceDescription": "Tokyo에서 450미터 이내에 있습니다",
+       "skiLiftDistance": null,
+       "beachDistance": null,
+       "nearbyBeachNames": [],
+       "beachWalkingTime": null,
+       "geoDistanceMeters": null,
+       "isCentrallyLocated": true,
+       "isWithinBestLocationScoreArea": true,
+       "popularFreeDistrictName": "도쿄 역"
+      },
+      "mealPlanIncluded": null,
+      "persuasion": {
+       "autoextended": false,
+       "geniusRateAvailable": false,
+       "highlighted": false,
+       "preferred": true,
+       "preferredPlus": false,
+       "showNativeAdLabel": false,
+       "nativeAdId": null,
+       "nativeAdsCpc": null,
+       "nativeAdsTracking": null
+      },
+      "sponsoredListingData": null,
+      "ribbon": null,
+      "recommendedDate": {
+       "checkin": "",
+       "checkout": "",
+       "lengthOfStay": 0
+      },
+      "showGeniusLoginMessage": false,
+      "isInGeniusRateSharingUfiVariant": true,
+      "hostTraderLabel": "PROFESSIONAL",
+      "soldOutInfo": {
+       "isSoldOut": false,
+       "messages": [],
+       "alternativeDatesMessages": []
+      },
+      "nbWishlists": 0,
+      "nonMatchingFlexibleFilterOptions": [],
+      "visibilityBoosterEnabled": true,
+      "preferredCommissionBoostEnabled": false,
+      "showAdLabel": false,
+      "isNewlyOpened": false,
+      "propertySustainability": {
+       "isSustainable": true,
+       "certifications": [
+        {
+         "name": "GSTC Hotel Standard"
+        }
+       ]
+      },
+      "seoThemes": [],
+      "propertyTypeTagMatch": null,
+      "relocationMode": null,
+      "bundleRatesAvailable": false,
+      "propertyUspBadges": [],
+      "matchingUnitConfigurations": {
+       "commonConfiguration": {
+        "name": null,
+        "unitId": 0,
+        "bedConfigurations": [
+         {
+          "beds": [
+           {
+            "count": 1,
+            "type": 3
+           }
+          ],
+          "nbAllBeds": 1
+         }
+        ],
+        "nbAllBeds": 1,
+        "nbBathrooms": 1,
+        "nbBedrooms": 0,
+        "nbKitchens": 1,
+        "nbLivingrooms": 0,
+        "nbUnits": 1,
+        "unitTypeNames": [
+         {
+          "translation": "단독으로 사용하는 스튜디오 1개"
+         }
+        ],
+        "localizedArea": {
+         "localizedArea": "33",
+         "unit": "m²"
+        },
+        "hasAirCondition": null
+       },
+       "unitConfigurations": [
+        {
+         "name": "수페리어 스튜디오",
+         "unitId": 163783401,
+         "bedConfigurations": [
+          {
+           "beds": [
+            {
+             "count": 1,
+             "type": 3
+            }
+           ],
+           "nbAllBeds": 1
+          }
+         ],
+         "apartmentRooms": [],
+         "nbAllBeds": 1,
+         "nbBathrooms": 1,
+         "nbBedrooms": 0,
+         "nbKitchens": 1,
+         "nbLivingrooms": 0,
+         "nbUnits": 1,
+         "unitTypeNames": [
+          {
+           "translation": "단독으로 사용하는 스튜디오 1개"
+          }
+         ],
+         "localizedArea": {
+          "localizedArea": "33",
+          "unit": "m²"
+         },
+         "unitTypeId": 12,
+         "hasAirCondition": null
+        }
+       ]
+      },
+      "blocks": [
+       {
+        "blockId": {
+         "roomId": "163783401",
+         "occupancy": 2,
+         "policyGroupId": "0",
+         "packageId": "0",
+         "mealPlanId": 0,
+         "bundleId": 0
+        },
+        "finalPrice": {
+         "amount": 1448125.4802454486,
+         "currency": "KRW"
+        },
+        "originalPrice": {
+         "amount": 174645.60017147893,
+         "currency": "JPY"
+        },
+        "onlyXLeftMessage": null,
+        "onlyXLeftCount": null,
+        "freeCancellationUntil": null,
+        "hasCrib": false,
+        "blockMatchTags": {
+         "childStaysForFree": false,
+         "freeStayChildrenAges": []
+        },
+        "thirdPartyInventoryContext": {
+         "isTpiBlock": true
+        },
+        "mealPlanIncluded": null
+       }
+      ],
+      "bookerExperienceContentUIComponentProps": [],
+      "cardLabels": [],
+      "personalizedPhotos": [],
+      "generatedPropertyTitle": "",
+      "descriptionSummary": null,
+      "priceDisplayInfoIrene": {
+       "chargesInfo": {
+        "translation": "추가 요금이 발생할 수 있습니다"
+       },
+       "displayPrice": {
+        "copy": {
+         "translation": "총 요금"
+        },
+        "amountPerStay": {
+         "amount": "₩1,448,125",
+         "amountRounded": "₩1,448,125",
+         "amountUnformatted": 1448125.4802454486,
+         "currency": "KRW"
+        },
+        "amountPerStayHotelCurr": {
+         "amount": "¥174,646",
+         "amountRounded": "¥174,646",
+         "amountUnformatted": 174645.60017147893,
+         "currency": "JPY"
+        }
+       },
+       "averagePricePerNight": {
+        "amount": "",
+        "amountRounded": "",
+        "amountUnformatted": 0,
+        "currency": ""
+       },
+       "priceBeforeDiscount": {
+        "copy": {
+         "translation": null
+        },
+        "amountPerStay": {
+         "amount": "",
+         "amountRounded": "",
+         "amountUnformatted": 0,
+         "currency": ""
+        }
+       },
+       "rewards": {
+        "rewardsList": [],
+        "rewardsAggregated": {
+         "amountPerStay": {
+          "amount": "",
+          "amountRounded": "",
+          "amountUnformatted": 0,
+          "currency": ""
+         },
+         "copy": {
+          "translation": null
+         }
+        }
+       },
+       "useRoundedAmount": true,
+       "discounts": [],
+       "excludedCharges": {
+        "excludeChargesAggregated": {
+         "copy": {
+          "translation": null
+         },
+         "amountPerStay": {
+          "amount": "₩165,529",
+          "amountRounded": "₩165,529",
+          "amountUnformatted": 165529.22032485818,
+          "currency": "KRW"
+         }
+        },
+        "excludeChargesList": [
+         {
+          "chargeMode": "PER_STAY",
+          "chargeInclusion": "EXCLUDED",
+          "chargeType": 23,
+          "amountPerStay": {
+           "amount": "₩165,529",
+           "amountRounded": "₩165,529",
+           "amountUnformatted": 165529.22032485818,
+           "currency": "KRW"
+          }
+         },
+         {
+          "chargeMode": "INCALCULABLE",
+          "chargeInclusion": "EXCLUDED",
+          "chargeType": 22,
+          "amountPerStay": {
+           "amount": "₩0",
+           "amountRounded": "₩0",
+           "amountUnformatted": 0,
+           "currency": "KRW"
+          }
+         }
+        ]
+       },
+       "taxExceptions": [],
+       "displayConfig": [
+        {
+         "key": "use_nightly_prices",
+         "value": false
+        },
+        {
+         "key": "use_nightly_as_dominant",
+         "value": false
+        },
+        {
+         "key": "use_js_tracking",
+         "value": true
+        }
+       ],
+       "serverTranslations": []
+      },
+      "licenseDetails": null,
+      "isTpiExclusiveProperty": false,
+      "propertyCribsAvailabilityLabel": null,
+      "trackOnView": [
+       {
+        "type": 0,
+        "experimentHash": "ODRdeRRNPLbbHVJSBeXJKHIDJNMTKe",
+        "value": 2
+       },
+       {
+        "type": 0,
+        "experimentHash": "ODRdeRRNPLbbHVJSBeXJKHIDJNMTKe",
+        "value": 3
+       },
+       {
+        "type": 0,
+        "experimentHash": "ODRdeRRNPLbbHVJSBeXJKHIDJNMTKe",
+        "value": 6
+       }
+      ]
+     },
+     {
+      "personalizedSummary": {
+       "summary": "",
+       "reviewsCount": 0,
+       "segment": "",
+       "languageCode": ""
+      },
+      "acceptsWalletCredit": false,
+      "basicPropertyData": {
+       "accommodationTypeId": 204,
+       "id": 339923,
+       "isTestProperty": false,
+       "location": {
+        "address": "Chiyoda-ku Marunouchi  1-6-3 ",
+        "city": "Tokyo",
+        "countryCode": "jp",
+        "distanceToPointOfSearchKm": 0.24224922942331392,
+        "latitude": 35.68333733724954,
+        "longitude": 139.76658046245575
+       },
+       "pageName": "marunouchi-hotel",
+       "ufi": -246227,
+       "reviews": {
+        "totalScore": 9.1,
+        "reviewsCount": 2036,
+        "totalScoreTextTag": {
+         "translation": "최고"
+        },
+        "showScore": true,
+        "secondaryScore": 9.7,
+        "secondaryTextTag": {
+         "translation": "위치",
+         "tag": "hotel_location"
+        },
+        "showSecondaryScore": true
+       },
+       "externalReviews": null,
+       "starRating": {
+        "value": 5,
+        "symbol": "STARS",
+        "caption": {
+         "translation": "성급 정보는 숙소 측에서 Booking.com에 제공하는 것으로, 보통 공식적인 호텔 평가 기관이나 기타 제3자에 의해 결정됩니다."
+        },
+        "tocLink": {
+         "translation": "자세한 정보는 '서비스 운영 방식' 페이지를 참고해 주세요"
+        },
+        "showAdditionalInfoIcon": false
+       },
+       "isClosed": false,
+       "paymentConfig": {
+        "installments": null
+       }
+      },
+      "customBadges": {
+       "showSkiToDoor": false,
+       "showBhTravelCreditBadge": false,
+       "showOnlineCheckinBadge": null
+      },
+      "description": null,
+      "displayName": {
+       "text": "마루노우치 호텔(Marunouchi Hotel)",
+       "translationTag": {
+        "translation": null
+       }
+      },
+      "geniusInfo": {
+       "benefitsCommunication": {
+        "header": {
+         "title": "일부 옵션에서 제공하는 Genius 혜택"
+        },
+        "items": [
+         {
+          "title": "세금 및 기타 비용을 제외한 요금에 10% 할인이 적용됩니다"
+         }
+        ]
+       },
+       "geniusBenefits": 1,
+       "geniusBenefitsData": {
+        "hotelCardHasFreeBreakfast": null,
+        "hotelCardHasFreeRoomUpgrade": null,
+        "sortedBenefits": [
+         "genius_discount_10"
+        ]
+       },
+       "showGeniusRateBadge": true
+      },
+      "location": {
+       "displayLocation": "치요다, 도쿄",
+       "mainDistance": "지도 중앙에서의 거리: 250m",
+       "publicTransportDistanceDescription": "Tokyo에서 250미터 이내에 있습니다",
+       "skiLiftDistance": null,
+       "beachDistance": null,
+       "nearbyBeachNames": [],
+       "beachWalkingTime": null,
+       "geoDistanceMeters": null,
+       "isCentrallyLocated": true,
+       "isWithinBestLocationScoreArea": true,
+       "popularFreeDistrictName": "도쿄 역"
+      },
+      "mealPlanIncluded": null,
+      "persuasion": {
+       "autoextended": false,
+       "geniusRateAvailable": false,
+       "highlighted": false,
+       "preferred": true,
+       "preferredPlus": false,
+       "showNativeAdLabel": false,
+       "nativeAdId": null,
+       "nativeAdsCpc": null,
+       "nativeAdsTracking": null
+      },
+      "sponsoredListingData": null,
+      "ribbon": null,
+      "recommendedDate": {
+       "checkin": "",
+       "checkout": "",
+       "lengthOfStay": 0
+      },
+      "showGeniusLoginMessage": false,
+      "isInGeniusRateSharingUfiVariant": true,
+      "hostTraderLabel": "PROFESSIONAL",
+      "soldOutInfo": {
+       "isSoldOut": false,
+       "messages": [],
+       "alternativeDatesMessages": []
+      },
+      "nbWishlists": 0,
+      "nonMatchingFlexibleFilterOptions": [],
+      "visibilityBoosterEnabled": true,
+      "preferredCommissionBoostEnabled": false,
+      "showAdLabel": false,
+      "isNewlyOpened": false,
+      "propertySustainability": {
+       "isSustainable": false,
+       "certifications": null
+      },
+      "seoThemes": [],
+      "propertyTypeTagMatch": null,
+      "relocationMode": null,
+      "bundleRatesAvailable": false,
+      "propertyUspBadges": [],
+      "matchingUnitConfigurations": {
+       "commonConfiguration": {
+        "name": null,
+        "unitId": 0,
+        "bedConfigurations": [
+         {
+          "beds": [
+           {
+            "count": 2,
+            "type": 1
+           }
+          ],
+          "nbAllBeds": 2
+         }
+        ],
+        "nbAllBeds": 2,
+        "nbBathrooms": 0,
+        "nbBedrooms": 0,
+        "nbKitchens": 0,
+        "nbLivingrooms": 0,
+        "nbUnits": 1,
+        "unitTypeNames": [],
+        "localizedArea": null,
+        "hasAirCondition": null
+       },
+       "unitConfigurations": [
+        {
+         "name": "컴포트 트윈룸 - 금연실",
+         "unitId": 33992382,
+         "bedConfigurations": [
+          {
+           "beds": [
+            {
+             "count": 2,
+             "type": 1
+            }
+           ],
+           "nbAllBeds": 2
+          }
+         ],
+         "apartmentRooms": [],
+         "nbAllBeds": 2,
+         "nbBathrooms": 0,
+         "nbBedrooms": 0,
+         "nbKitchens": 0,
+         "nbLivingrooms": 0,
+         "nbUnits": 1,
+         "unitTypeNames": [],
+         "localizedArea": null,
+         "unitTypeId": 8,
+         "hasAirCondition": null
+        }
+       ]
+      },
+      "blocks": [
+       {
+        "blockId": {
+         "roomId": "33992382",
+         "occupancy": 2,
+         "policyGroupId": "0",
+         "packageId": "0",
+         "mealPlanId": 0,
+         "bundleId": 0
+        },
+        "finalPrice": {
+         "amount": 1629342.6370632823,
+         "currency": "KRW"
+        },
+        "originalPrice": {
+         "amount": 196500.5979224026,
+         "currency": "JPY"
+        },
+        "onlyXLeftMessage": null,
+        "onlyXLeftCount": null,
+        "freeCancellationUntil": "2027-01-12T15:00:00Z",
+        "hasCrib": false,
+        "blockMatchTags": {
+         "childStaysForFree": false,
+         "freeStayChildrenAges": []
+        },
+        "thirdPartyInventoryContext": {
+         "isTpiBlock": true
+        },
+        "mealPlanIncluded": null
+       }
+      ],
+      "bookerExperienceContentUIComponentProps": [],
+      "cardLabels": [],
+      "personalizedPhotos": [],
+      "generatedPropertyTitle": "",
+      "descriptionSummary": null,
+      "priceDisplayInfoIrene": {
+       "chargesInfo": {
+        "translation": "추가 요금이 발생할 수 있습니다"
+       },
+       "displayPrice": {
+        "copy": {
+         "translation": "총 요금"
+        },
+        "amountPerStay": {
+         "amount": "₩1,629,343",
+         "amountRounded": "₩1,629,343",
+         "amountUnformatted": 1629342.6370632823,
+         "currency": "KRW"
+        },
+        "amountPerStayHotelCurr": {
+         "amount": "¥196,501",
+         "amountRounded": "¥196,501",
+         "amountUnformatted": 196500.5979224026,
+         "currency": "JPY"
+        }
+       },
+       "averagePricePerNight": {
+        "amount": "",
+        "amountRounded": "",
+        "amountUnformatted": 0,
+        "currency": ""
+       },
+       "priceBeforeDiscount": {
+        "copy": {
+         "translation": null
+        },
+        "amountPerStay": {
+         "amount": "",
+         "amountRounded": "",
+         "amountUnformatted": 0,
+         "currency": ""
+        }
+       },
+       "rewards": {
+        "rewardsList": [],
+        "rewardsAggregated": {
+         "amountPerStay": {
+          "amount": "",
+          "amountRounded": "",
+          "amountUnformatted": 0,
+          "currency": ""
+         },
+         "copy": {
+          "translation": null
+         }
+        }
+       },
+       "useRoundedAmount": true,
+       "discounts": [],
+       "excludedCharges": {
+        "excludeChargesAggregated": {
+         "copy": {
+          "translation": null
+         },
+         "amountPerStay": {
+          "amount": "₩178,947",
+          "amountRounded": "₩178,947",
+          "amountUnformatted": 178947.24134924417,
+          "currency": "KRW"
+         }
+        },
+        "excludeChargesList": [
+         {
+          "chargeMode": "PER_STAY",
+          "chargeInclusion": "EXCLUDED",
+          "chargeType": 23,
+          "amountPerStay": {
+           "amount": "₩178,947",
+           "amountRounded": "₩178,947",
+           "amountUnformatted": 178947.24134924417,
+           "currency": "KRW"
+          }
+         },
+         {
+          "chargeMode": "INCALCULABLE",
+          "chargeInclusion": "EXCLUDED",
+          "chargeType": 22,
+          "amountPerStay": {
+           "amount": "₩0",
+           "amountRounded": "₩0",
+           "amountUnformatted": 0,
+           "currency": "KRW"
+          }
+         }
+        ]
+       },
+       "taxExceptions": [],
+       "displayConfig": [
+        {
+         "key": "use_nightly_prices",
+         "value": false
+        },
+        {
+         "key": "use_nightly_as_dominant",
+         "value": false
+        },
+        {
+         "key": "use_js_tracking",
+         "value": true
+        }
+       ],
+       "serverTranslations": []
+      },
+      "licenseDetails": null,
+      "isTpiExclusiveProperty": false,
+      "propertyCribsAvailabilityLabel": null,
+      "trackOnView": [
+       {
+        "type": 0,
+        "experimentHash": "ODRdeRRNPLbbHVJSBeXJKHIDJNMTKe",
+        "value": 2
+       },
+       {
+        "type": 0,
+        "experimentHash": "ODRdeRRNPLbbHVJSBeXJKHIDJNMTKe",
+        "value": 3
+       },
+       {
+        "type": 0,
+        "experimentHash": "ODRdeRRNPLbbHVJSBeXJKHIDJNMTKe",
+        "value": 6
+       }
+      ]
+     },
+     {
+      "personalizedSummary": {
+       "summary": "",
+       "reviewsCount": 0,
+       "segment": "",
+       "languageCode": ""
+      },
+      "acceptsWalletCredit": false,
+      "basicPropertyData": {
+       "accommodationTypeId": 204,
+       "id": 179820,
+       "isTestProperty": false,
+       "location": {
+        "address": "Chiyoda-ku, Marunouchi Trust Tower Main, 1-8-3 Marunouchi,",
+        "city": "Tokyo",
+        "countryCode": "jp",
+        "distanceToPointOfSearchKm": 0.247680006436423,
+        "latitude": 35.68256391884006,
+        "longitude": 139.76926803588867
+       },
+       "pageName": "shangri-la-tokyo",
+       "ufi": -246227,
+       "reviews": {
+        "totalScore": 9.3,
+        "reviewsCount": 378,
+        "totalScoreTextTag": {
+         "translation": "최고"
+        },
+        "showScore": true,
+        "secondaryScore": 9.6,
+        "secondaryTextTag": {
+         "translation": "위치",
+         "tag": "hotel_location"
+        },
+        "showSecondaryScore": true
+       },
+       "externalReviews": null,
+       "starRating": {
+        "value": 5,
+        "symbol": "STARS",
+        "caption": {
+         "translation": "성급 정보는 숙소 측에서 Booking.com에 제공하는 것으로, 보통 공식적인 호텔 평가 기관이나 기타 제3자에 의해 결정됩니다."
+        },
+        "tocLink": {
+         "translation": "자세한 정보는 '서비스 운영 방식' 페이지를 참고해 주세요"
+        },
+        "showAdditionalInfoIcon": false
+       },
+       "isClosed": false,
+       "paymentConfig": {
+        "installments": null
+       }
+      },
+      "customBadges": {
+       "showSkiToDoor": false,
+       "showBhTravelCreditBadge": false,
+       "showOnlineCheckinBadge": null
+      },
+      "description": null,
+      "displayName": {
+       "text": "Shangri-La Tokyo",
+       "translationTag": {
+        "translation": null
+       }
+      },
+      "geniusInfo": null,
+      "location": {
+       "displayLocation": "치요다, 도쿄",
+       "mainDistance": "지도 중앙에서의 거리: 250m",
+       "publicTransportDistanceDescription": "Mitsukoshimae에서 450미터 이내에 있습니다",
+       "skiLiftDistance": null,
+       "beachDistance": null,
+       "nearbyBeachNames": [],
+       "beachWalkingTime": null,
+       "geoDistanceMeters": null,
+       "isCentrallyLocated": true,
+       "isWithinBestLocationScoreArea": true,
+       "popularFreeDistrictName": "도쿄 역"
+      },
+      "mealPlanIncluded": null,
+      "persuasion": {
+       "autoextended": false,
+       "geniusRateAvailable": false,
+       "highlighted": false,
+       "preferred": false,
+       "preferredPlus": false,
+       "showNativeAdLabel": false,
+       "nativeAdId": null,
+       "nativeAdsCpc": null,
+       "nativeAdsTracking": null
+      },
+      "sponsoredListingData": null,
+      "ribbon": null,
+      "recommendedDate": {
+       "checkin": "",
+       "checkout": "",
+       "lengthOfStay": 0
+      },
+      "showGeniusLoginMessage": false,
+      "isInGeniusRateSharingUfiVariant": true,
+      "hostTraderLabel": "PROFESSIONAL",
+      "soldOutInfo": {
+       "isSoldOut": false,
+       "messages": [],
+       "alternativeDatesMessages": []
+      },
+      "nbWishlists": 0,
+      "nonMatchingFlexibleFilterOptions": [],
+      "visibilityBoosterEnabled": false,
+      "preferredCommissionBoostEnabled": false,
+      "showAdLabel": false,
+      "isNewlyOpened": false,
+      "propertySustainability": {
+       "isSustainable": false,
+       "certifications": null
+      },
+      "seoThemes": [],
+      "propertyTypeTagMatch": null,
+      "relocationMode": null,
+      "bundleRatesAvailable": false,
+      "propertyUspBadges": [],
+      "matchingUnitConfigurations": {
+       "commonConfiguration": {
+        "name": null,
+        "unitId": 0,
+        "bedConfigurations": [
+         {
+          "beds": [
+           {
+            "count": 2,
+            "type": 1
+           }
+          ],
+          "nbAllBeds": 2
+         }
+        ],
+        "nbAllBeds": 2,
+        "nbBathrooms": 0,
+        "nbBedrooms": 0,
+        "nbKitchens": 0,
+        "nbLivingrooms": 0,
+        "nbUnits": 1,
+        "unitTypeNames": [],
+        "localizedArea": null,
+        "hasAirCondition": null
+       },
+       "unitConfigurations": [
+        {
+         "name": "디럭스 트윈룸",
+         "unitId": 17982013,
+         "bedConfigurations": [
+          {
+           "beds": [
+            {
+             "count": 2,
+             "type": 1
+            }
+           ],
+           "nbAllBeds": 2
+          }
+         ],
+         "apartmentRooms": [],
+         "nbAllBeds": 2,
+         "nbBathrooms": 0,
+         "nbBedrooms": 0,
+         "nbKitchens": 0,
+         "nbLivingrooms": 0,
+         "nbUnits": 1,
+         "unitTypeNames": [],
+         "localizedArea": null,
+         "unitTypeId": 8,
+         "hasAirCondition": null
+        }
+       ]
+      },
+      "blocks": [
+       {
+        "blockId": {
+         "roomId": "17982013",
+         "occupancy": 2,
+         "policyGroupId": "338802154",
+         "packageId": "0",
+         "mealPlanId": 2,
+         "bundleId": 0
+        },
+        "finalPrice": {
+         "amount": 2635915.963688079,
+         "currency": "KRW"
+        },
+        "originalPrice": {
+         "amount": 317894.5,
+         "currency": "JPY"
+        },
+        "onlyXLeftMessage": {
+         "tag": null,
+         "variables": [],
+         "translation": "이 요금으로 남은 옵션 7개"
+        },
+        "onlyXLeftCount": 7,
+        "freeCancellationUntil": "2027-01-16T15:00:00Z",
+        "hasCrib": false,
+        "blockMatchTags": {
+         "childStaysForFree": false,
+         "freeStayChildrenAges": []
+        },
+        "thirdPartyInventoryContext": {
+         "isTpiBlock": false
+        },
+        "mealPlanIncluded": null
+       }
+      ],
+      "bookerExperienceContentUIComponentProps": [],
+      "cardLabels": [],
+      "personalizedPhotos": [],
+      "generatedPropertyTitle": "",
+      "descriptionSummary": null,
+      "priceDisplayInfoIrene": {
+       "chargesInfo": {
+        "translation": "+ 세금 및 기타 요금(₩9,950)"
+       },
+       "displayPrice": {
+        "copy": {
+         "translation": "총 요금"
+        },
+        "amountPerStay": {
+         "amount": "₩2,635,916",
+         "amountRounded": "₩2,635,916",
+         "amountUnformatted": 2635915.963688079,
+         "currency": "KRW"
+        },
+        "amountPerStayHotelCurr": {
+         "amount": "¥317,895",
+         "amountRounded": "¥317,895",
+         "amountUnformatted": 317894.5,
+         "currency": "JPY"
+        }
+       },
+       "averagePricePerNight": {
+        "amount": "",
+        "amountRounded": "",
+        "amountUnformatted": 0,
+        "currency": ""
+       },
+       "priceBeforeDiscount": {
+        "copy": {
+         "translation": "₩1,255,198 × 3박"
+        },
+        "amountPerStay": {
+         "amount": "₩3,765,594",
+         "amountRounded": "₩3,765,594",
+         "amountUnformatted": 3765594.233840112,
+         "currency": "KRW"
+        }
+       },
+       "rewards": {
+        "rewardsList": [],
+        "rewardsAggregated": {
+         "amountPerStay": {
+          "amount": "",
+          "amountRounded": "",
+          "amountUnformatted": 0,
+          "currency": ""
+         },
+         "copy": {
+          "translation": null
+         }
+        }
+       },
+       "useRoundedAmount": true,
+       "discounts": [
+        {
+         "amount": {
+          "amount": "₩1,129,678",
+          "amountRounded": "₩1,129,678",
+          "amountUnformatted": 1129678.2701520333,
+          "currency": "KRW"
+         },
+         "name": {
+          "translation": "할인"
+         },
+         "description": {
+          "translation": "숙소 측에서 제공하는 할인이 적용됩니다."
+         },
+         "itemType": "rate",
+         "productId": "basic-deal"
+        }
+       ],
+       "excludedCharges": {
+        "excludeChargesAggregated": {
+         "copy": {
+          "translation": null
+         },
+         "amountPerStay": {
+          "amount": "₩9,950",
+          "amountRounded": "₩9,950",
+          "amountUnformatted": 9950.153766188765,
+          "currency": "KRW"
+         }
+        },
+        "excludeChargesList": [
+         {
+          "chargeMode": "PER_PERSON_PER_NIGHT",
+          "chargeInclusion": "EXCLUDED",
+          "chargeType": 22,
+          "amountPerStay": {
+           "amount": "₩9,950",
+           "amountRounded": "₩9,950",
+           "amountUnformatted": 9950.153766188765,
+           "currency": "KRW"
+          }
+         }
+        ]
+       },
+       "taxExceptions": [],
+       "displayConfig": [
+        {
+         "key": "use_nightly_prices",
+         "value": false
+        },
+        {
+         "key": "use_nightly_as_dominant",
+         "value": false
+        },
+        {
+         "key": "use_js_tracking",
+         "value": true
+        }
+       ],
+       "serverTranslations": []
+      },
+      "licenseDetails": null,
+      "isTpiExclusiveProperty": false,
+      "propertyCribsAvailabilityLabel": null,
+      "trackOnView": [
+       {
+        "type": 0,
+        "experimentHash": "ODRdeRRNPLbbHVJSBeXJKHIDJNMTKe",
+        "value": 2
+       },
+       {
+        "type": 0,
+        "experimentHash": "ODRdeRRNPLbbHVJSBeXJKHIDJNMTKe",
+        "value": 3
+       },
+       {
+        "type": 0,
+        "experimentHash": "ODRdeRRNPLbbHVJSBeXJKHIDJNMTKe",
+        "value": 6
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "4": [
+  {
+   "data": {
+    "results": [
+     {
+      "personalizedSummary": {
+       "summary": "",
+       "reviewsCount": 0,
+       "segment": "",
+       "languageCode": ""
+      },
+      "acceptsWalletCredit": false,
+      "basicPropertyData": {
+       "accommodationTypeId": 204,
+       "id": 397746,
+       "isTestProperty": false,
+       "location": {
+        "address": "Chiyoda-ku Marunouchi 1-9-1",
+        "city": "Tokyo",
+        "countryCode": "jp",
+        "distanceToPointOfSearchKm": 0.1050227714131191,
+        "latitude": 35.68145279758043,
+        "longitude": 139.7659796476364
+       },
+       "pageName": "tokyo-station",
+       "ufi": -246227,
+       "reviews": {
+        "totalScore": 9.5,
+        "reviewsCount": 1194,
+        "totalScoreTextTag": {
+         "translation": "강력 추천"
+        },
+        "showScore": true,
+        "secondaryScore": 9.8,
+        "secondaryTextTag": {
+         "translation": "위치",
+         "tag": "hotel_location"
+        },
+        "showSecondaryScore": true
+       },
+       "externalReviews": null,
+       "starRating": {
+        "value": 5,
+        "symbol": "STARS",
+        "caption": {
+         "translation": "성급 정보는 숙소 측에서 Booking.com에 제공하는 것으로, 보통 공식적인 호텔 평가 기관이나 기타 제3자에 의해 결정됩니다."
+        },
+        "tocLink": {
+         "translation": "자세한 정보는 '서비스 운영 방식' 페이지를 참고해 주세요"
+        },
+        "showAdditionalInfoIcon": false
+       },
+       "isClosed": false,
+       "paymentConfig": {
+        "installments": null
+       }
+      },
+      "customBadges": {
+       "showSkiToDoor": false,
+       "showBhTravelCreditBadge": false,
+       "showOnlineCheckinBadge": null
+      },
+      "description": null,
+      "displayName": {
+       "text": "더 도쿄 스테이션 호텔 (The Tokyo Station Hotel)",
+       "translationTag": {
+        "translation": null
+       }
+      },
+      "geniusInfo": null,
+      "location": {
+       "displayLocation": "치요다, 도쿄",
+       "mainDistance": "지도 중앙에서의 거리: 100m",
+       "publicTransportDistanceDescription": "Tokyo에서 150미터 이내에 있습니다",
+       "skiLiftDistance": null,
+       "beachDistance": null,
+       "nearbyBeachNames": [],
+       "beachWalkingTime": null,
+       "geoDistanceMeters": null,
+       "isCentrallyLocated": true,
+       "isWithinBestLocationScoreArea": true,
+       "popularFreeDistrictName": "도쿄 역"
+      },
+      "mealPlanIncluded": null,
+      "persuasion": {
+       "autoextended": false,
+       "geniusRateAvailable": false,
+       "highlighted": false,
+       "preferred": false,
+       "preferredPlus": false,
+       "showNativeAdLabel": false,
+       "nativeAdId": null,
+       "nativeAdsCpc": null,
+       "nativeAdsTracking": null
+      },
+      "sponsoredListingData": null,
+      "ribbon": null,
+      "recommendedDate": {
+       "checkin": "",
+       "checkout": "",
+       "lengthOfStay": 0
+      },
+      "showGeniusLoginMessage": false,
+      "isInGeniusRateSharingUfiVariant": true,
+      "hostTraderLabel": "PROFESSIONAL",
+      "soldOutInfo": {
+       "isSoldOut": false,
+       "messages": [],
+       "alternativeDatesMessages": []
+      },
+      "nbWishlists": 0,
+      "nonMatchingFlexibleFilterOptions": [],
+      "visibilityBoosterEnabled": false,
+      "preferredCommissionBoostEnabled": false,
+      "showAdLabel": false,
+      "isNewlyOpened": false,
+      "propertySustainability": {
+       "isSustainable": true,
+       "certifications": [
+        {
+         "name": "Sakura Quality An ESG Practice"
+        }
+       ]
+      },
+      "seoThemes": [],
+      "propertyTypeTagMatch": null,
+      "relocationMode": null,
+      "bundleRatesAvailable": false,
+      "propertyUspBadges": [
+       {
+        "name": "bar",
+        "translatedName": "바",
+        "facilityId": 7
+       }
+      ],
+      "matchingUnitConfigurations": {
+       "commonConfiguration": {
+        "name": null,
+        "unitId": 0,
+        "bedConfigurations": [
+         {
+          "beds": [
+           {
+            "count": 4,
+            "type": 1
+           }
+          ],
+          "nbAllBeds": 4
+         }
+        ],
+        "nbAllBeds": 4,
+        "nbBathrooms": 0,
+        "nbBedrooms": 0,
+        "nbKitchens": 0,
+        "nbLivingrooms": 0,
+        "nbUnits": 2,
+        "unitTypeNames": [],
+        "localizedArea": null,
+        "hasAirCondition": null
+       },
+       "unitConfigurations": [
+        {
+         "name": "사우스 윙 수페리어 트윈 - 흡연실",
+         "unitId": 39774605,
+         "bedConfigurations": [
+          {
+           "beds": [
+            {
+             "count": 2,
+             "type": 1
+            }
+           ],
+           "nbAllBeds": 2
+          }
+         ],
+         "apartmentRooms": [],
+         "nbAllBeds": 2,
+         "nbBathrooms": 0,
+         "nbBedrooms": 0,
+         "nbKitchens": 0,
+         "nbLivingrooms": 0,
+         "nbUnits": 1,
+         "unitTypeNames": [],
+         "localizedArea": null,
+         "unitTypeId": 8,
+         "hasAirCondition": null
+        },
+        {
+         "name": "맨션 트윈룸 - 금연실",
+         "unitId": 39774610,
+         "bedConfigurations": [
+          {
+           "beds": [
+            {
+             "count": 2,
+             "type": 1
+            }
+           ],
+           "nbAllBeds": 2
+          }
+         ],
+         "apartmentRooms": [],
+         "nbAllBeds": 2,
+         "nbBathrooms": 0,
+         "nbBedrooms": 0,
+         "nbKitchens": 0,
+         "nbLivingrooms": 0,
+         "nbUnits": 1,
+         "unitTypeNames": [],
+         "localizedArea": null,
+         "unitTypeId": 8,
+         "hasAirCondition": null
+        }
+       ]
+      },
+      "blocks": [
+       {
+        "blockId": {
+         "roomId": "39774605",
+         "occupancy": 2,
+         "policyGroupId": "195223121",
+         "packageId": "0",
+         "mealPlanId": 2,
+         "bundleId": 0
+        },
+        "finalPrice": {
+         "amount": 3121213.984146923,
+         "currency": "KRW"
+        },
+        "originalPrice": {
+         "amount": 376422,
+         "currency": "JPY"
+        },
+        "onlyXLeftMessage": null,
+        "onlyXLeftCount": null,
+        "freeCancellationUntil": "2027-01-18T15:00:00Z",
+        "hasCrib": false,
+        "blockMatchTags": {
+         "childStaysForFree": false,
+         "freeStayChildrenAges": []
+        },
+        "thirdPartyInventoryContext": {
+         "isTpiBlock": false
+        },
+        "mealPlanIncluded": null
+       },
+       {
+        "blockId": {
+         "roomId": "39774610",
+         "occupancy": 2,
+         "policyGroupId": "195223121",
+         "packageId": "0",
+         "mealPlanId": 2,
+         "bundleId": 0
+        },
+        "finalPrice": {
+         "amount": 4413291.201455365,
+         "currency": "KRW"
+        },
+        "originalPrice": {
+         "amount": 532248,
+         "currency": "JPY"
+        },
+        "onlyXLeftMessage": null,
+        "onlyXLeftCount": null,
+        "freeCancellationUntil": "2027-01-18T15:00:00Z",
+        "hasCrib": false,
+        "blockMatchTags": {
+         "childStaysForFree": false,
+         "freeStayChildrenAges": []
+        },
+        "thirdPartyInventoryContext": {
+         "isTpiBlock": false
+        },
+        "mealPlanIncluded": null
+       }
+      ],
+      "bookerExperienceContentUIComponentProps": [],
+      "cardLabels": [],
+      "personalizedPhotos": [],
+      "generatedPropertyTitle": "",
+      "descriptionSummary": null,
+      "priceDisplayInfoIrene": {
+       "chargesInfo": {
+        "translation": "추가 요금이 발생할 수 있습니다"
+       },
+       "displayPrice": {
+        "copy": {
+         "translation": "총 요금"
+        },
+        "amountPerStay": {
+         "amount": "₩7,534,505",
+         "amountRounded": "₩7,534,505",
+         "amountUnformatted": 7534505.185602288,
+         "currency": "KRW"
+        },
+        "amountPerStayHotelCurr": {
+         "amount": "¥908,670",
+         "amountRounded": "¥908,670",
+         "amountUnformatted": 908670,
+         "currency": "JPY"
+        }
+       },
+       "averagePricePerNight": {
+        "amount": "",
+        "amountRounded": "",
+        "amountUnformatted": 0,
+        "currency": ""
+       },
+       "priceBeforeDiscount": {
+        "copy": {
+         "translation": null
+        },
+        "amountPerStay": {
+         "amount": "",
+         "amountRounded": "",
+         "amountUnformatted": 0,
+         "currency": ""
+        }
+       },
+       "rewards": {
+        "rewardsList": [],
+        "rewardsAggregated": {
+         "amountPerStay": {
+          "amount": "",
+          "amountRounded": "",
+          "amountUnformatted": 0,
+          "currency": ""
+         },
+         "copy": {
+          "translation": null
+         }
+        }
+       },
+       "useRoundedAmount": true,
+       "discounts": [],
+       "excludedCharges": {
+        "excludeChargesAggregated": {
+         "copy": {
+          "translation": null
+         },
+         "amountPerStay": {
+          "amount": "",
+          "amountRounded": "",
+          "amountUnformatted": 0,
+          "currency": ""
+         }
+        },
+        "excludeChargesList": [
+         {
+          "chargeMode": "INCALCULABLE",
+          "chargeInclusion": "EXCLUDED",
+          "chargeType": 22,
+          "amountPerStay": {
+           "amount": "₩0",
+           "amountRounded": "₩0",
+           "amountUnformatted": 0,
+           "currency": "KRW"
+          }
+         }
+        ]
+       },
+       "taxExceptions": [],
+       "displayConfig": [
+        {
+         "key": "use_nightly_prices",
+         "value": false
+        },
+        {
+         "key": "use_nightly_as_dominant",
+         "value": false
+        },
+        {
+         "key": "use_js_tracking",
+         "value": true
+        }
+       ],
+       "serverTranslations": []
+      },
+      "licenseDetails": null,
+      "isTpiExclusiveProperty": false,
+      "propertyCribsAvailabilityLabel": null,
+      "trackOnView": [
+       {
+        "type": 0,
+        "experimentHash": "ODRdeRRNPLbbHVJSBeXJKHIDJNMTKe",
+        "value": 2
+       },
+       {
+        "type": 0,
+        "experimentHash": "ODRdeRRNPLbbHVJSBeXJKHIDJNMTKe",
+        "value": 3
+       },
+       {
+        "type": 0,
+        "experimentHash": "ODRdeRRNPLbbHVJSBeXJKHIDJNMTKe",
+        "value": 8
+       }
+      ]
+     },
+     {
+      "personalizedSummary": {
+       "summary": "",
+       "reviewsCount": 0,
+       "segment": "",
+       "languageCode": ""
+      },
+      "acceptsWalletCredit": false,
+      "basicPropertyData": {
+       "accommodationTypeId": 204,
+       "id": 1637834,
+       "isTestProperty": false,
+       "location": {
+        "address": "Chiyoda-ku, Marunouchi 1-8-2",
+        "city": "Tokyo",
+        "countryCode": "jp",
+        "distanceToPointOfSearchKm": 0.2233957069742755,
+        "latitude": 35.68202258036077,
+        "longitude": 139.76935654878616
+       },
+       "pageName": "oakwood-premier-tokyo",
+       "ufi": -246227,
+       "reviews": {
+        "totalScore": 9,
+        "reviewsCount": 579,
+        "totalScoreTextTag": {
+         "translation": "최고"
+        },
+        "showScore": true,
+        "secondaryScore": 9.6,
+        "secondaryTextTag": {
+         "translation": "위치",
+         "tag": "hotel_location"
+        },
+        "showSecondaryScore": true
+       },
+       "externalReviews": null,
+       "starRating": {
+        "value": 5,
+        "symbol": "STARS",
+        "caption": {
+         "translation": "성급 정보는 숙소 측에서 Booking.com에 제공하는 것으로, 보통 공식적인 호텔 평가 기관이나 기타 제3자에 의해 결정됩니다."
+        },
+        "tocLink": {
+         "translation": "자세한 정보는 '서비스 운영 방식' 페이지를 참고해 주세요"
+        },
+        "showAdditionalInfoIcon": false
+       },
+       "isClosed": false,
+       "paymentConfig": {
+        "installments": null
+       }
+      },
+      "customBadges": {
+       "showSkiToDoor": false,
+       "showBhTravelCreditBadge": false,
+       "showOnlineCheckinBadge": null
+      },
+      "description": null,
+      "displayName": {
+       "text": "오크우드 프리미어 도쿄(Oakwood Premier Tokyo)",
+       "translationTag": {
+        "translation": null
+       }
+      },
+      "geniusInfo": null,
+      "location": {
+       "displayLocation": "치요다, 도쿄",
+       "mainDistance": "지도 중앙에서의 거리: 200m",
+       "publicTransportDistanceDescription": "Tokyo에서 450미터 이내에 있습니다",
+       "skiLiftDistance": null,
+       "beachDistance": null,
+       "nearbyBeachNames": [],
+       "beachWalkingTime": null,
+       "geoDistanceMeters": null,
+       "isCentrallyLocated": true,
+       "isWithinBestLocationScoreArea": true,
+       "popularFreeDistrictName": "도쿄 역"
+      },
+      "mealPlanIncluded": null,
+      "persuasion": {
+       "autoextended": false,
+       "geniusRateAvailable": false,
+       "highlighted": false,
+       "preferred": true,
+       "preferredPlus": false,
+       "showNativeAdLabel": false,
+       "nativeAdId": null,
+       "nativeAdsCpc": null,
+       "nativeAdsTracking": null
+      },
+      "sponsoredListingData": null,
+      "ribbon": null,
+      "recommendedDate": {
+       "checkin": "",
+       "checkout": "",
+       "lengthOfStay": 0
+      },
+      "showGeniusLoginMessage": false,
+      "isInGeniusRateSharingUfiVariant": true,
+      "hostTraderLabel": "PROFESSIONAL",
+      "soldOutInfo": {
+       "isSoldOut": false,
+       "messages": [],
+       "alternativeDatesMessages": []
+      },
+      "nbWishlists": 0,
+      "nonMatchingFlexibleFilterOptions": [],
+      "visibilityBoosterEnabled": true,
+      "preferredCommissionBoostEnabled": false,
+      "showAdLabel": false,
+      "isNewlyOpened": false,
+      "propertySustainability": {
+       "isSustainable": true,
+       "certifications": [
+        {
+         "name": "GSTC Hotel Standard"
+        }
+       ]
+      },
+      "seoThemes": [],
+      "propertyTypeTagMatch": null,
+      "relocationMode": null,
+      "bundleRatesAvailable": false,
+      "propertyUspBadges": [
+       {
+        "name": "bar",
+        "translatedName": "바",
+        "facilityId": 7
+       }
+      ],
+      "matchingUnitConfigurations": {
+       "commonConfiguration": {
+        "name": null,
+        "unitId": 0,
+        "bedConfigurations": [
+         {
+          "beds": [
+           {
+            "count": 2,
+            "type": 3
+           }
+          ],
+          "nbAllBeds": 2
+         }
+        ],
+        "nbAllBeds": 2,
+        "nbBathrooms": 2,
+        "nbBedrooms": 0,
+        "nbKitchens": 2,
+        "nbLivingrooms": 0,
+        "nbUnits": 2,
+        "unitTypeNames": [
+         {
+          "translation": "단독으로 사용하는 스튜디오 2개"
+         }
+        ],
+        "localizedArea": null,
+        "hasAirCondition": null
+       },
+       "unitConfigurations": [
+        {
+         "name": "이그제큐티브 스튜디오",
+         "unitId": 163783406,
+         "bedConfigurations": [
+          {
+           "beds": [
+            {
+             "count": 2,
+             "type": 3
+            }
+           ],
+           "nbAllBeds": 2
+          }
+         ],
+         "apartmentRooms": [],
+         "nbAllBeds": 2,
+         "nbBathrooms": 2,
+         "nbBedrooms": 0,
+         "nbKitchens": 2,
+         "nbLivingrooms": 0,
+         "nbUnits": 2,
+         "unitTypeNames": [
+          {
+           "translation": "단독으로 사용하는 스튜디오 2개"
+          }
+         ],
+         "localizedArea": null,
+         "unitTypeId": 12,
+         "hasAirCondition": null
+        }
+       ]
+      },
+      "blocks": [
+       {
+        "blockId": {
+         "roomId": "163783406",
+         "occupancy": 2,
+         "policyGroupId": "373588740",
+         "packageId": "0",
+         "mealPlanId": 2,
+         "bundleId": 0
+        },
+        "finalPrice": {
+         "amount": 2247625.0602598866,
+         "currency": "KRW"
+        },
+        "originalPrice": {
+         "amount": 271066.17,
+         "currency": "JPY"
+        },
+        "onlyXLeftMessage": null,
+        "onlyXLeftCount": null,
+        "freeCancellationUntil": "2027-01-18T15:00:00Z",
+        "hasCrib": false,
+        "blockMatchTags": {
+         "childStaysForFree": false,
+         "freeStayChildrenAges": []
+        },
+        "thirdPartyInventoryContext": {
+         "isTpiBlock": false
+        },
+        "mealPlanIncluded": null
+       },
+       {
+        "blockId": {
+         "roomId": "163783406",
+         "occupancy": 2,
+         "policyGroupId": "373588740",
+         "packageId": "0",
+         "mealPlanId": 2,
+         "bundleId": 0
+        },
+        "finalPrice": {
+         "amount": 2247625.0602598866,
+         "currency": "KRW"
+        },
+        "originalPrice": {
+         "amount": 271066.17,
+         "currency": "JPY"
+        },
+        "onlyXLeftMessage": null,
+        "onlyXLeftCount": null,
+        "freeCancellationUntil": "2027-01-18T15:00:00Z",
+        "hasCrib": false,
+        "blockMatchTags": {
+         "childStaysForFree": false,
+         "freeStayChildrenAges": []
+        },
+        "thirdPartyInventoryContext": {
+         "isTpiBlock": false
+        },
+        "mealPlanIncluded": null
+       }
+      ],
+      "bookerExperienceContentUIComponentProps": [],
+      "cardLabels": [],
+      "personalizedPhotos": [],
+      "generatedPropertyTitle": "",
+      "descriptionSummary": null,
+      "priceDisplayInfoIrene": {
+       "chargesInfo": {
+        "translation": "추가 요금이 발생할 수 있습니다"
+       },
+       "displayPrice": {
+        "copy": {
+         "translation": "총 요금"
+        },
+        "amountPerStay": {
+         "amount": "₩4,495,250",
+         "amountRounded": "₩4,495,250",
+         "amountUnformatted": 4495250.120519773,
+         "currency": "KRW"
+        },
+        "amountPerStayHotelCurr": {
+         "amount": "¥542,132",
+         "amountRounded": "¥542,132",
+         "amountUnformatted": 542132.34,
+         "currency": "JPY"
+        }
+       },
+       "averagePricePerNight": {
+        "amount": "",
+        "amountRounded": "",
+        "amountUnformatted": 0,
+        "currency": ""
+       },
+       "priceBeforeDiscount": {
+        "copy": {
+         "translation": "₩1,611,201 × 3박"
+        },
+        "amountPerStay": {
+         "amount": "₩4,833,602",
+         "amountRounded": "₩4,833,602",
+         "amountUnformatted": 4833602.280128787,
+         "currency": "KRW"
+        }
+       },
+       "rewards": {
+        "rewardsList": [],
+        "rewardsAggregated": {
+         "amountPerStay": {
+          "amount": "",
+          "amountRounded": "",
+          "amountUnformatted": 0,
+          "currency": ""
+         },
+         "copy": {
+          "translation": null
+         }
+        }
+       },
+       "useRoundedAmount": true,
+       "discounts": [
+        {
+         "amount": {
+          "amount": "₩338,352",
+          "amountRounded": "₩338,352",
+          "amountUnformatted": 338352.1596090155,
+          "currency": "KRW"
+         },
+         "name": {
+          "translation": "할인"
+         },
+         "description": {
+          "translation": "숙소 측에서 제공하는 할인이 적용됩니다."
+         },
+         "itemType": "rate",
+         "productId": "basic-deal"
+        }
+       ],
+       "excludedCharges": {
+        "excludeChargesAggregated": {
+         "copy": {
+          "translation": null
+         },
+         "amountPerStay": {
+          "amount": "",
+          "amountRounded": "",
+          "amountUnformatted": 0,
+          "currency": ""
+         }
+        },
+        "excludeChargesList": [
+         {
+          "chargeMode": "INCALCULABLE",
+          "chargeInclusion": "EXCLUDED",
+          "chargeType": 22,
+          "amountPerStay": {
+           "amount": "₩0",
+           "amountRounded": "₩0",
+           "amountUnformatted": 0,
+           "currency": "KRW"
+          }
+         }
+        ]
+       },
+       "taxExceptions": [],
+       "displayConfig": [
+        {
+         "key": "use_nightly_prices",
+         "value": false
+        },
+        {
+         "key": "use_nightly_as_dominant",
+         "value": false
+        },
+        {
+         "key": "use_js_tracking",
+         "value": true
+        }
+       ],
+       "serverTranslations": []
+      },
+      "licenseDetails": null,
+      "isTpiExclusiveProperty": false,
+      "propertyCribsAvailabilityLabel": null,
+      "trackOnView": [
+       {
+        "type": 0,
+        "experimentHash": "ODRdeRRNPLbbHVJSBeXJKHIDJNMTKe",
+        "value": 2
+       },
+       {
+        "type": 0,
+        "experimentHash": "ODRdeRRNPLbbHVJSBeXJKHIDJNMTKe",
+        "value": 3
+       },
+       {
+        "type": 0,
+        "experimentHash": "ODRdeRRNPLbbHVJSBeXJKHIDJNMTKe",
+        "value": 8
+       }
+      ]
+     },
+     {
+      "personalizedSummary": {
+       "summary": "",
+       "reviewsCount": 0,
+       "segment": "",
+       "languageCode": ""
+      },
+      "acceptsWalletCredit": false,
+      "basicPropertyData": {
+       "accommodationTypeId": 204,
+       "id": 339923,
+       "isTestProperty": false,
+       "location": {
+        "address": "Chiyoda-ku Marunouchi  1-6-3 ",
+        "city": "Tokyo",
+        "countryCode": "jp",
+        "distanceToPointOfSearchKm": 0.24224922942331392,
+        "latitude": 35.68333733724954,
+        "longitude": 139.76658046245575
+       },
+       "pageName": "marunouchi-hotel",
+       "ufi": -246227,
+       "reviews": {
+        "totalScore": 9.1,
+        "reviewsCount": 2036,
+        "totalScoreTextTag": {
+         "translation": "최고"
+        },
+        "showScore": true,
+        "secondaryScore": 9.7,
+        "secondaryTextTag": {
+         "translation": "위치",
+         "tag": "hotel_location"
+        },
+        "showSecondaryScore": true
+       },
+       "externalReviews": null,
+       "starRating": {
+        "value": 5,
+        "symbol": "STARS",
+        "caption": {
+         "translation": "성급 정보는 숙소 측에서 Booking.com에 제공하는 것으로, 보통 공식적인 호텔 평가 기관이나 기타 제3자에 의해 결정됩니다."
+        },
+        "tocLink": {
+         "translation": "자세한 정보는 '서비스 운영 방식' 페이지를 참고해 주세요"
+        },
+        "showAdditionalInfoIcon": false
+       },
+       "isClosed": false,
+       "paymentConfig": {
+        "installments": null
+       }
+      },
+      "customBadges": {
+       "showSkiToDoor": false,
+       "showBhTravelCreditBadge": false,
+       "showOnlineCheckinBadge": null
+      },
+      "description": null,
+      "displayName": {
+       "text": "마루노우치 호텔(Marunouchi Hotel)",
+       "translationTag": {
+        "translation": null
+       }
+      },
+      "geniusInfo": {
+       "benefitsCommunication": {
+        "header": {
+         "title": "일부 옵션에서 제공하는 Genius 혜택"
+        },
+        "items": [
+         {
+          "title": "세금 및 기타 비용을 제외한 요금에 10% 할인이 적용됩니다"
+         }
+        ]
+       },
+       "geniusBenefits": 1,
+       "geniusBenefitsData": {
+        "hotelCardHasFreeBreakfast": null,
+        "hotelCardHasFreeRoomUpgrade": null,
+        "sortedBenefits": [
+         "genius_discount_10"
+        ]
+       },
+       "showGeniusRateBadge": true
+      },
+      "location": {
+       "displayLocation": "치요다, 도쿄",
+       "mainDistance": "지도 중앙에서의 거리: 250m",
+       "publicTransportDistanceDescription": "Tokyo에서 250미터 이내에 있습니다",
+       "skiLiftDistance": null,
+       "beachDistance": null,
+       "nearbyBeachNames": [],
+       "beachWalkingTime": null,
+       "geoDistanceMeters": null,
+       "isCentrallyLocated": true,
+       "isWithinBestLocationScoreArea": true,
+       "popularFreeDistrictName": "도쿄 역"
+      },
+      "mealPlanIncluded": null,
+      "persuasion": {
+       "autoextended": false,
+       "geniusRateAvailable": false,
+       "highlighted": false,
+       "preferred": true,
+       "preferredPlus": false,
+       "showNativeAdLabel": false,
+       "nativeAdId": null,
+       "nativeAdsCpc": null,
+       "nativeAdsTracking": null
+      },
+      "sponsoredListingData": null,
+      "ribbon": null,
+      "recommendedDate": {
+       "checkin": "",
+       "checkout": "",
+       "lengthOfStay": 0
+      },
+      "showGeniusLoginMessage": false,
+      "isInGeniusRateSharingUfiVariant": true,
+      "hostTraderLabel": "PROFESSIONAL",
+      "soldOutInfo": {
+       "isSoldOut": false,
+       "messages": [],
+       "alternativeDatesMessages": []
+      },
+      "nbWishlists": 0,
+      "nonMatchingFlexibleFilterOptions": [],
+      "visibilityBoosterEnabled": true,
+      "preferredCommissionBoostEnabled": false,
+      "showAdLabel": false,
+      "isNewlyOpened": false,
+      "propertySustainability": {
+       "isSustainable": false,
+       "certifications": null
+      },
+      "seoThemes": [],
+      "propertyTypeTagMatch": null,
+      "relocationMode": null,
+      "bundleRatesAvailable": false,
+      "propertyUspBadges": [
+       {
+        "name": "bar",
+        "translatedName": "바",
+        "facilityId": 7
+       }
+      ],
+      "matchingUnitConfigurations": {
+       "commonConfiguration": {
+        "name": null,
+        "unitId": 0,
+        "bedConfigurations": [
+         {
+          "beds": [
+           {
+            "count": 4,
+            "type": 1
+           }
+          ],
+          "nbAllBeds": 4
+         }
+        ],
+        "nbAllBeds": 4,
+        "nbBathrooms": 0,
+        "nbBedrooms": 0,
+        "nbKitchens": 0,
+        "nbLivingrooms": 0,
+        "nbUnits": 2,
+        "unitTypeNames": [],
+        "localizedArea": null,
+        "hasAirCondition": null
+       },
+       "unitConfigurations": [
+        {
+         "name": "컴포트 트윈룸 - 금연실",
+         "unitId": 33992382,
+         "bedConfigurations": [
+          {
+           "beds": [
+            {
+             "count": 4,
+             "type": 1
+            }
+           ],
+           "nbAllBeds": 4
+          }
+         ],
+         "apartmentRooms": [],
+         "nbAllBeds": 4,
+         "nbBathrooms": 0,
+         "nbBedrooms": 0,
+         "nbKitchens": 0,
+         "nbLivingrooms": 0,
+         "nbUnits": 2,
+         "unitTypeNames": [],
+         "localizedArea": null,
+         "unitTypeId": 8,
+         "hasAirCondition": null
+        }
+       ]
+      },
+      "blocks": [
+       {
+        "blockId": {
+         "roomId": "33992382",
+         "occupancy": 0,
+         "policyGroupId": "429625142",
+         "packageId": "0",
+         "mealPlanId": 2,
+         "bundleId": 0
+        },
+        "finalPrice": {
+         "amount": 1878799.2280547498,
+         "currency": "KRW"
+        },
+        "originalPrice": {
+         "amount": 226585.35,
+         "currency": "JPY"
+        },
+        "onlyXLeftMessage": null,
+        "onlyXLeftCount": null,
+        "freeCancellationUntil": "2027-01-12T15:00:00Z",
+        "hasCrib": false,
+        "blockMatchTags": {
+         "childStaysForFree": false,
+         "freeStayChildrenAges": []
+        },
+        "thirdPartyInventoryContext": {
+         "isTpiBlock": false
+        },
+        "mealPlanIncluded": null
+       },
+       {
+        "blockId": {
+         "roomId": "33992382",
+         "occupancy": 0,
+         "policyGroupId": "429625142",
+         "packageId": "0",
+         "mealPlanId": 2,
+         "bundleId": 0
+        },
+        "finalPrice": {
+         "amount": 1878799.2280547498,
+         "currency": "KRW"
+        },
+        "originalPrice": {
+         "amount": 226585.35,
+         "currency": "JPY"
+        },
+        "onlyXLeftMessage": null,
+        "onlyXLeftCount": null,
+        "freeCancellationUntil": "2027-01-12T15:00:00Z",
+        "hasCrib": false,
+        "blockMatchTags": {
+         "childStaysForFree": false,
+         "freeStayChildrenAges": []
+        },
+        "thirdPartyInventoryContext": {
+         "isTpiBlock": false
+        },
+        "mealPlanIncluded": null
+       }
+      ],
+      "bookerExperienceContentUIComponentProps": [],
+      "cardLabels": [],
+      "personalizedPhotos": [],
+      "generatedPropertyTitle": "",
+      "descriptionSummary": null,
+      "priceDisplayInfoIrene": {
+       "chargesInfo": {
+        "translation": "추가 요금이 발생할 수 있습니다"
+       },
+       "displayPrice": {
+        "copy": {
+         "translation": "총 요금"
+        },
+        "amountPerStay": {
+         "amount": "₩3,757,598",
+         "amountRounded": "₩3,757,598",
+         "amountUnformatted": 3757598.4561094996,
+         "currency": "KRW"
+        },
+        "amountPerStayHotelCurr": {
+         "amount": "¥453,171",
+         "amountRounded": "¥453,171",
+         "amountUnformatted": 453170.7,
+         "currency": "JPY"
+        }
+       },
+       "averagePricePerNight": {
+        "amount": "",
+        "amountRounded": "",
+        "amountUnformatted": 0,
+        "currency": ""
+       },
+       "priceBeforeDiscount": {
+        "copy": {
+         "translation": "₩1,637,298 × 3박"
+        },
+        "amountPerStay": {
+         "amount": "₩4,911,893",
+         "amountRounded": "₩4,911,893",
+         "amountUnformatted": 4911893.406679084,
+         "currency": "KRW"
+        }
+       },
+       "rewards": {
+        "rewardsList": [],
+        "rewardsAggregated": {
+         "amountPerStay": {
+          "amount": "",
+          "amountRounded": "",
+          "amountUnformatted": 0,
+          "currency": ""
+         },
+         "copy": {
+          "translation": null
+         }
+        }
+       },
+       "useRoundedAmount": true,
+       "discounts": [
+        {
+         "amount": {
+          "amount": "₩663,106",
+          "amountRounded": "₩663,106",
+          "amountUnformatted": 663105.6099016768,
+          "currency": "KRW"
+         },
+         "name": {
+          "translation": "할인"
+         },
+         "description": {
+          "translation": "숙소 측에서 제공하는 할인이 적용됩니다."
+         },
+         "itemType": "rate",
+         "productId": "basic-deal"
+        },
+        {
+         "amount": {
+          "amount": "₩491,189",
+          "amountRounded": "₩491,189",
+          "amountUnformatted": 491189.3406679084,
+          "currency": "KRW"
+         },
+         "name": {
+          "translation": "Genius 할인"
+         },
+         "description": {
+          "translation": "로그인하거나 무료로 가입하면 Genius 회원 전용 할인 요금으로 예약하실 수 있습니다."
+         },
+         "itemType": "rate",
+         "productId": "genius_discount_10"
+        }
+       ],
+       "excludedCharges": {
+        "excludeChargesAggregated": {
+         "copy": {
+          "translation": null
+         },
+         "amountPerStay": {
+          "amount": "",
+          "amountRounded": "",
+          "amountUnformatted": 0,
+          "currency": ""
+         }
+        },
+        "excludeChargesList": [
+         {
+          "chargeMode": "INCALCULABLE",
+          "chargeInclusion": "EXCLUDED",
+          "chargeType": 22,
+          "amountPerStay": {
+           "amount": "₩0",
+           "amountRounded": "₩0",
+           "amountUnformatted": 0,
+           "currency": "KRW"
+          }
+         }
+        ]
+       },
+       "taxExceptions": [],
+       "displayConfig": [
+        {
+         "key": "use_nightly_prices",
+         "value": false
+        },
+        {
+         "key": "use_nightly_as_dominant",
+         "value": false
+        },
+        {
+         "key": "use_js_tracking",
+         "value": true
+        }
+       ],
+       "serverTranslations": []
+      },
+      "licenseDetails": null,
+      "isTpiExclusiveProperty": false,
+      "propertyCribsAvailabilityLabel": null,
+      "trackOnView": [
+       {
+        "type": 0,
+        "experimentHash": "ODRdeRRNPLbbHVJSBeXJKHIDJNMTKe",
+        "value": 2
+       },
+       {
+        "type": 0,
+        "experimentHash": "ODRdeRRNPLbbHVJSBeXJKHIDJNMTKe",
+        "value": 3
+       },
+       {
+        "type": 0,
+        "experimentHash": "ODRdeRRNPLbbHVJSBeXJKHIDJNMTKe",
+        "value": 8
+       }
+      ]
+     },
+     {
+      "personalizedSummary": {
+       "summary": "",
+       "reviewsCount": 0,
+       "segment": "",
+       "languageCode": ""
+      },
+      "acceptsWalletCredit": false,
+      "basicPropertyData": {
+       "accommodationTypeId": 204,
+       "id": 179820,
+       "isTestProperty": false,
+       "location": {
+        "address": "Chiyoda-ku, Marunouchi Trust Tower Main, 1-8-3 Marunouchi,",
+        "city": "Tokyo",
+        "countryCode": "jp",
+        "distanceToPointOfSearchKm": 0.247680006436423,
+        "latitude": 35.68256391884006,
+        "longitude": 139.76926803588867
+       },
+       "pageName": "shangri-la-tokyo",
+       "ufi": -246227,
+       "reviews": {
+        "totalScore": 9.3,
+        "reviewsCount": 378,
+        "totalScoreTextTag": {
+         "translation": "최고"
+        },
+        "showScore": true,
+        "secondaryScore": 9.6,
+        "secondaryTextTag": {
+         "translation": "위치",
+         "tag": "hotel_location"
+        },
+        "showSecondaryScore": true
+       },
+       "externalReviews": null,
+       "starRating": {
+        "value": 5,
+        "symbol": "STARS",
+        "caption": {
+         "translation": "성급 정보는 숙소 측에서 Booking.com에 제공하는 것으로, 보통 공식적인 호텔 평가 기관이나 기타 제3자에 의해 결정됩니다."
+        },
+        "tocLink": {
+         "translation": "자세한 정보는 '서비스 운영 방식' 페이지를 참고해 주세요"
+        },
+        "showAdditionalInfoIcon": false
+       },
+       "isClosed": false,
+       "paymentConfig": {
+        "installments": null
+       }
+      },
+      "customBadges": {
+       "showSkiToDoor": false,
+       "showBhTravelCreditBadge": false,
+       "showOnlineCheckinBadge": null
+      },
+      "description": null,
+      "displayName": {
+       "text": "Shangri-La Tokyo",
+       "translationTag": {
+        "translation": null
+       }
+      },
+      "geniusInfo": null,
+      "location": {
+       "displayLocation": "치요다, 도쿄",
+       "mainDistance": "지도 중앙에서의 거리: 250m",
+       "publicTransportDistanceDescription": "Mitsukoshimae에서 450미터 이내에 있습니다",
+       "skiLiftDistance": null,
+       "beachDistance": null,
+       "nearbyBeachNames": [],
+       "beachWalkingTime": null,
+       "geoDistanceMeters": null,
+       "isCentrallyLocated": true,
+       "isWithinBestLocationScoreArea": true,
+       "popularFreeDistrictName": "도쿄 역"
+      },
+      "mealPlanIncluded": null,
+      "persuasion": {
+       "autoextended": false,
+       "geniusRateAvailable": false,
+       "highlighted": false,
+       "preferred": false,
+       "preferredPlus": false,
+       "showNativeAdLabel": false,
+       "nativeAdId": null,
+       "nativeAdsCpc": null,
+       "nativeAdsTracking": null
+      },
+      "sponsoredListingData": null,
+      "ribbon": null,
+      "recommendedDate": {
+       "checkin": "",
+       "checkout": "",
+       "lengthOfStay": 0
+      },
+      "showGeniusLoginMessage": false,
+      "isInGeniusRateSharingUfiVariant": true,
+      "hostTraderLabel": "PROFESSIONAL",
+      "soldOutInfo": {
+       "isSoldOut": false,
+       "messages": [],
+       "alternativeDatesMessages": []
+      },
+      "nbWishlists": 0,
+      "nonMatchingFlexibleFilterOptions": [],
+      "visibilityBoosterEnabled": false,
+      "preferredCommissionBoostEnabled": false,
+      "showAdLabel": false,
+      "isNewlyOpened": false,
+      "propertySustainability": {
+       "isSustainable": false,
+       "certifications": null
+      },
+      "seoThemes": [],
+      "propertyTypeTagMatch": null,
+      "relocationMode": null,
+      "bundleRatesAvailable": false,
+      "propertyUspBadges": [
+       {
+        "name": "swimming_pool",
+        "translatedName": "수영장",
+        "facilityId": 433
+       }
+      ],
+      "matchingUnitConfigurations": {
+       "commonConfiguration": {
+        "name": null,
+        "unitId": 0,
+        "bedConfigurations": [
+         {
+          "beds": [
+           {
+            "count": 4,
+            "type": 1
+           }
+          ],
+          "nbAllBeds": 4
+         }
+        ],
+        "nbAllBeds": 4,
+        "nbBathrooms": 0,
+        "nbBedrooms": 0,
+        "nbKitchens": 0,
+        "nbLivingrooms": 0,
+        "nbUnits": 2,
+        "unitTypeNames": [],
+        "localizedArea": null,
+        "hasAirCondition": null
+       },
+       "unitConfigurations": [
+        {
+         "name": "디럭스 트윈룸",
+         "unitId": 17982013,
+         "bedConfigurations": [
+          {
+           "beds": [
+            {
+             "count": 4,
+             "type": 1
+            }
+           ],
+           "nbAllBeds": 4
+          }
+         ],
+         "apartmentRooms": [],
+         "nbAllBeds": 4,
+         "nbBathrooms": 0,
+         "nbBedrooms": 0,
+         "nbKitchens": 0,
+         "nbLivingrooms": 0,
+         "nbUnits": 2,
+         "unitTypeNames": [],
+         "localizedArea": null,
+         "unitTypeId": 8,
+         "hasAirCondition": null
+        }
+       ]
+      },
+      "blocks": [
+       {
+        "blockId": {
+         "roomId": "17982013",
+         "occupancy": 2,
+         "policyGroupId": "338802154",
+         "packageId": "0",
+         "mealPlanId": 2,
+         "bundleId": 0
+        },
+        "finalPrice": {
+         "amount": 2635915.963688079,
+         "currency": "KRW"
+        },
+        "originalPrice": {
+         "amount": 317894.5,
+         "currency": "JPY"
+        },
+        "onlyXLeftMessage": null,
+        "onlyXLeftCount": null,
+        "freeCancellationUntil": "2027-01-16T15:00:00Z",
+        "hasCrib": false,
+        "blockMatchTags": {
+         "childStaysForFree": false,
+         "freeStayChildrenAges": []
+        },
+        "thirdPartyInventoryContext": {
+         "isTpiBlock": false
+        },
+        "mealPlanIncluded": null
+       },
+       {
+        "blockId": {
+         "roomId": "17982013",
+         "occupancy": 2,
+         "policyGroupId": "338802154",
+         "packageId": "0",
+         "mealPlanId": 2,
+         "bundleId": 0
+        },
+        "finalPrice": {
+         "amount": 2635915.963688079,
+         "currency": "KRW"
+        },
+        "originalPrice": {
+         "amount": 317894.5,
+         "currency": "JPY"
+        },
+        "onlyXLeftMessage": null,
+        "onlyXLeftCount": null,
+        "freeCancellationUntil": "2027-01-16T15:00:00Z",
+        "hasCrib": false,
+        "blockMatchTags": {
+         "childStaysForFree": false,
+         "freeStayChildrenAges": []
+        },
+        "thirdPartyInventoryContext": {
+         "isTpiBlock": false
+        },
+        "mealPlanIncluded": null
+       }
+      ],
+      "bookerExperienceContentUIComponentProps": [],
+      "cardLabels": [],
+      "personalizedPhotos": [],
+      "generatedPropertyTitle": "",
+      "descriptionSummary": null,
+      "priceDisplayInfoIrene": {
+       "chargesInfo": {
+        "translation": "+ 세금 및 기타 요금(₩19,900)"
+       },
+       "displayPrice": {
+        "copy": {
+         "translation": "총 요금"
+        },
+        "amountPerStay": {
+         "amount": "₩5,271,832",
+         "amountRounded": "₩5,271,832",
+         "amountUnformatted": 5271831.927376158,
+         "currency": "KRW"
+        },
+        "amountPerStayHotelCurr": {
+         "amount": "¥635,789",
+         "amountRounded": "¥635,789",
+         "amountUnformatted": 635789,
+         "currency": "JPY"
+        }
+       },
+       "averagePricePerNight": {
+        "amount": "",
+        "amountRounded": "",
+        "amountUnformatted": 0,
+        "currency": ""
+       },
+       "priceBeforeDiscount": {
+        "copy": {
+         "translation": "₩2,510,396 × 3박"
+        },
+        "amountPerStay": {
+         "amount": "₩7,531,188",
+         "amountRounded": "₩7,531,188",
+         "amountUnformatted": 7531188.467680224,
+         "currency": "KRW"
+        }
+       },
+       "rewards": {
+        "rewardsList": [],
+        "rewardsAggregated": {
+         "amountPerStay": {
+          "amount": "",
+          "amountRounded": "",
+          "amountUnformatted": 0,
+          "currency": ""
+         },
+         "copy": {
+          "translation": null
+         }
+        }
+       },
+       "useRoundedAmount": true,
+       "discounts": [
+        {
+         "amount": {
+          "amount": "₩2,259,357",
+          "amountRounded": "₩2,259,357",
+          "amountUnformatted": 2259356.5403040666,
+          "currency": "KRW"
+         },
+         "name": {
+          "translation": "할인"
+         },
+         "description": {
+          "translation": "숙소 측에서 제공하는 할인이 적용됩니다."
+         },
+         "itemType": "rate",
+         "productId": "basic-deal"
+        }
+       ],
+       "excludedCharges": {
+        "excludeChargesAggregated": {
+         "copy": {
+          "translation": null
+         },
+         "amountPerStay": {
+          "amount": "₩19,900",
+          "amountRounded": "₩19,900",
+          "amountUnformatted": 19900.30753237753,
+          "currency": "KRW"
+         }
+        },
+        "excludeChargesList": [
+         {
+          "chargeMode": "PER_PERSON_PER_NIGHT",
+          "chargeInclusion": "EXCLUDED",
+          "chargeType": 22,
+          "amountPerStay": {
+           "amount": "₩19,900",
+           "amountRounded": "₩19,900",
+           "amountUnformatted": 19900.30753237753,
+           "currency": "KRW"
+          }
+         }
+        ]
+       },
+       "taxExceptions": [],
+       "displayConfig": [
+        {
+         "key": "use_nightly_prices",
+         "value": false
+        },
+        {
+         "key": "use_nightly_as_dominant",
+         "value": false
+        },
+        {
+         "key": "use_js_tracking",
+         "value": true
+        }
+       ],
+       "serverTranslations": []
+      },
+      "licenseDetails": null,
+      "isTpiExclusiveProperty": false,
+      "propertyCribsAvailabilityLabel": null,
+      "trackOnView": [
+       {
+        "type": 0,
+        "experimentHash": "ODRdeRRNPLbbHVJSBeXJKHIDJNMTKe",
+        "value": 2
+       },
+       {
+        "type": 0,
+        "experimentHash": "ODRdeRRNPLbbHVJSBeXJKHIDJNMTKe",
+        "value": 3
+       },
+       {
+        "type": 0,
+        "experimentHash": "ODRdeRRNPLbbHVJSBeXJKHIDJNMTKe",
+        "value": 8
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
